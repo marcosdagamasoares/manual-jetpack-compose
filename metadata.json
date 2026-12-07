@@ -1,0 +1,6 @@
+{
+  "name": "Manual Jetpack Compose",
+  "description": "Projeto progressivo em Kotlin e Jetpack Compose do nível júnior ao avançado, com cada linha comentada em português para estudo e publicação.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

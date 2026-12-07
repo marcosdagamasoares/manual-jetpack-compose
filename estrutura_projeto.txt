@@ -1,0 +1,1994 @@
+Listagem de caminhos de pasta para o volume OS
+O número de série do volume é 1A18-256C
+C:.
+|   .env.example
+|   .gitignore
+|   arquivos.7z
+|   build.gradle.kts
+|   estrutura_projeto.txt
+|   gradle.properties
+|   local.properties
+|   Manual_Jetpack_Compose_KDP.docx
+|   metadata.json
+|   Projeto.7z
+|   Projeto_01.zip
+|   README.md
+|   settings.gradle.kts
+|   
++---.aistudio
+|   \---artifacts
+|       \---brain
+|           \---d4b43eb4-704f-4cfb-9ad1-d4306c666004
+|                   implementation_plan.md
+|                   implementation_plan.md.metadata.json
+|                   
++---.gradle
+|   |   file-system.probe
+|   |   
+|   +---9.3.1
+|   |   |   gc.properties
+|   |   |   
+|   |   +---checksums
+|   |   |       checksums.lock
+|   |   |       md5-checksums.bin
+|   |   |       sha1-checksums.bin
+|   |   |       
+|   |   +---executionHistory
+|   |   |       executionHistory.bin
+|   |   |       executionHistory.lock
+|   |   |       
+|   |   +---expanded
+|   |   +---fileChanges
+|   |   |       last-build.bin
+|   |   |       
+|   |   +---fileHashes
+|   |   |       fileHashes.bin
+|   |   |       fileHashes.lock
+|   |   |       resourceHashesCache.bin
+|   |   |       
+|   |   \---vcsMetadata
+|   +---buildOutputCleanup
+|   |       buildOutputCleanup.lock
+|   |       cache.properties
+|   |       outputFiles.bin
+|   |       
+|   +---configuration-cache
+|   |   |   configuration-cache.lock
+|   |   |   gc.properties
+|   |   |   
+|   |   +---1cca19cc-aaf2-41ae-95f1-e02280ec0e28
+|   |   +---3fc75319-0088-46b7-8e77-2d53cbb77634
+|   |   +---47a369e9-3807-4bec-b96b-94ac1ecf2380
+|   |   |       .globals.work.bin
+|   |   |       .strings.work.bin
+|   |   |       buildfingerprint.bin
+|   |   |       classloaderscopes.bin
+|   |   |       entry.bin
+|   |   |       projectfingerprint.bin
+|   |   |       work.bin
+|   |   |       _app.work.bin
+|   |   |       
+|   |   +---4xqzrda1ufsfdd3xkr4vrmu8j
+|   |   |       candidates.bin
+|   |   |       
+|   |   +---5ca593f2-78fa-47d4-8a53-5b8fe4bdff9f
+|   |   |       .globals.work.bin
+|   |   |       .strings.work.bin
+|   |   |       buildfingerprint.bin
+|   |   |       classloaderscopes.bin
+|   |   |       entry.bin
+|   |   |       projectfingerprint.bin
+|   |   |       work.bin
+|   |   |       _app.work.bin
+|   |   |       
+|   |   +---5q1ppjon0d7vwkdo3zbrsbfj4
+|   |   |       candidates.bin
+|   |   |       
+|   |   +---azparb90dh53vpgex83an2f8g
+|   |   |       candidates.bin
+|   |   |       
+|   |   +---b140a1fe-272d-4566-be04-cb9479c82f14
+|   |   +---d992bb53-114f-4613-b91f-f20aee7cd37b
+|   |   |       .globals.work.bin
+|   |   |       .strings.work.bin
+|   |   |       buildfingerprint.bin
+|   |   |       classloaderscopes.bin
+|   |   |       entry.bin
+|   |   |       projectfingerprint.bin
+|   |   |       work.bin
+|   |   |       _app.work.bin
+|   |   |       
+|   |   \---f10c3e81-5423-4238-8963-b89ed8fe424c
+|   \---vcs-1
+|           gc.properties
+|           
++---.idea
+|   |   .gitignore
+|   |   .name
+|   |   AndroidProjectSystem.xml
+|   |   compiler.xml
+|   |   deploymentTargetSelector.xml
+|   |   deviceManager.xml
+|   |   gradle.xml
+|   |   misc.xml
+|   |   runConfigurations.xml
+|   |   workspace.xml
+|   |   
+|   +---caches
+|   |       deviceStreaming.xml
+|   |       
+|   +---inspectionProfiles
+|   |       Project_Default.xml
+|   |       
+|   \---modules
+|       \---app
++---.kotlin
+|   \---sessions
++---app
+|   |   .gitignore
+|   |   build.gradle.kts
+|   |   proguard-rules.pro
+|   |   
+|   +---build
+|   |   +---generated
+|   |   |   +---ap_generated_sources
+|   |   |   |   \---debug
+|   |   |   |       \---out
+|   |   |   +---ksp
+|   |   |   |   \---debug
+|   |   |   |       \---kotlin
+|   |   |   |           \---com
+|   |   |   |               \---example
+|   |   |   |                   \---dados
+|   |   |   |                           MetaDao_Impl.kt
+|   |   |   |                           MetaFocoDatabase_Impl.kt
+|   |   |   |                           
+|   |   |   +---res
+|   |   |   |   +---pngs
+|   |   |   |   |   \---debug
+|   |   |   |   \---processDebugGoogleServices
+|   |   |   +---source
+|   |   |   |   \---buildConfig
+|   |   |   |       \---debug
+|   |   |   |           \---com
+|   |   |   |               \---example
+|   |   |   |                       BuildConfig.java
+|   |   |   |                       
+|   |   |   \---updated_navigation_xml
+|   |   |       \---debug
+|   |   +---gmpAppId
+|   |   +---intermediates
+|   |   |   +---aar_metadata_check
+|   |   |   |   \---debug
+|   |   |   |       \---checkDebugAarMetadata
+|   |   |   +---android_res_source_set_path_map
+|   |   |   |   \---debug
+|   |   |   |       \---mapDebugSourceSetPaths
+|   |   |   |               file-map.txt
+|   |   |   |               
+|   |   |   +---annotation_processor_list
+|   |   |   |   \---debug
+|   |   |   |       \---javaPreCompileDebug
+|   |   |   |               annotationProcessors.json
+|   |   |   |               
+|   |   |   +---apk
+|   |   |   |   \---debug
+|   |   |   |           app-debug.apk
+|   |   |   |           output-metadata.json
+|   |   |   |           
+|   |   |   +---apk_ide_redirect_file
+|   |   |   |   \---debug
+|   |   |   |       \---createDebugApkListingFileRedirect
+|   |   |   |               redirect.txt
+|   |   |   |               
+|   |   |   +---app_metadata
+|   |   |   |   \---debug
+|   |   |   |       \---writeDebugAppMetadata
+|   |   |   |               app-metadata.properties
+|   |   |   |               
+|   |   |   +---assets
+|   |   |   |   \---debug
+|   |   |   |       \---mergeDebugAssets
+|   |   |   +---built_in_kotlinc
+|   |   |   |   \---debug
+|   |   |   |       \---compileDebugKotlin
+|   |   |   |           \---classes
+|   |   |   |               +---com
+|   |   |   |               |   \---example
+|   |   |   |               |       |   ComposableSingletons$MainActivityKt.class
+|   |   |   |               |       |   MainActivity.class
+|   |   |   |               |       |   MainActivityKt.class
+|   |   |   |               |       |   
+|   |   |   |               |       +---capitulos
+|   |   |   |               |       |       Cap01TextoKt.class
+|   |   |   |               |       |       Cap02ColumnRowKt.class
+|   |   |   |               |       |       Cap03BotaoIconeKt.class
+|   |   |   |               |       |       Cap04CampoTextoKt.class
+|   |   |   |               |       |       Cap05SwitchCheckboxKt.class
+|   |   |   |               |       |       Cap06CardLazyColumnKt$Cap06CardLazyColumn$1$1$2$1$1.class
+|   |   |   |               |       |       Cap06CardLazyColumnKt$Cap06CardLazyColumn$1$1$2$2$1.class
+|   |   |   |               |       |       Cap06CardLazyColumnKt$Cap06CardLazyColumn$1$1$2$2$2.class
+|   |   |   |               |       |       Cap06CardLazyColumnKt$Cap06CardLazyColumn$1$1$2$2$3$1$1.class
+|   |   |   |               |       |       Cap06CardLazyColumnKt$Cap06CardLazyColumn$1$1$2$2$3.class
+|   |   |   |               |       |       Cap06CardLazyColumnKt$Cap06CardLazyColumn$1$1$2$2.class
+|   |   |   |               |       |       Cap06CardLazyColumnKt$Cap06CardLazyColumn$lambda$3$0$$inlined$items$default$1.class
+|   |   |   |               |       |       Cap06CardLazyColumnKt$Cap06CardLazyColumn$lambda$3$0$$inlined$items$default$2.class
+|   |   |   |               |       |       Cap06CardLazyColumnKt$Cap06CardLazyColumn$lambda$3$0$$inlined$items$default$3.class
+|   |   |   |               |       |       Cap06CardLazyColumnKt$Cap06CardLazyColumn$lambda$3$0$$inlined$items$default$4.class
+|   |   |   |               |       |       Cap06CardLazyColumnKt.class
+|   |   |   |               |       |       Cap07LazyVerticalGridKt$Cap07LazyVerticalGrid$1$1$1$2$1$1.class
+|   |   |   |               |       |       Cap07LazyVerticalGridKt$Cap07LazyVerticalGrid$1$1$1$2$2.class
+|   |   |   |               |       |       Cap07LazyVerticalGridKt$Cap07LazyVerticalGrid$lambda$4$0$0$$inlined$items$default$1.class
+|   |   |   |               |       |       Cap07LazyVerticalGridKt$Cap07LazyVerticalGrid$lambda$4$0$0$$inlined$items$default$2.class
+|   |   |   |               |       |       Cap07LazyVerticalGridKt$Cap07LazyVerticalGrid$lambda$4$0$0$$inlined$items$default$3.class
+|   |   |   |               |       |       Cap07LazyVerticalGridKt$Cap07LazyVerticalGrid$lambda$4$0$0$$inlined$items$default$4.class
+|   |   |   |               |       |       Cap07LazyVerticalGridKt$Cap07LazyVerticalGrid$lambda$4$0$0$$inlined$items$default$5.class
+|   |   |   |               |       |       Cap07LazyVerticalGridKt.class
+|   |   |   |               |       |       Cap08ScaffoldBarraKt$Cap08ScaffoldBarra$1$2$1$1$1.class
+|   |   |   |               |       |       Cap08ScaffoldBarraKt.class
+|   |   |   |               |       |       Cap09DialogModalSheetKt.class
+|   |   |   |               |       |       Cap10NavegacaoKt.class
+|   |   |   |               |       |       Cap11FocoViewModel.class
+|   |   |   |               |       |       Cap11ViewModelEstadoKt.class
+|   |   |   |               |       |       Cap12DataStorePrefsKt$Cap12DataStorePrefs$4$1$1.class
+|   |   |   |               |       |       Cap12DataStorePrefsKt$Cap12DataStorePrefs$5$1$1.class
+|   |   |   |               |       |       Cap12DataStorePrefsKt.class
+|   |   |   |               |       |       Cap13RoomBancoLocalKt$Cap13RoomBancoLocal$5$1$1.class
+|   |   |   |               |       |       Cap13RoomBancoLocalKt$Cap13RoomBancoLocal$6$1$1.class
+|   |   |   |               |       |       Cap13RoomBancoLocalKt$Cap13RoomBancoLocal$7$1$1.class
+|   |   |   |               |       |       Cap13RoomBancoLocalKt$ConteudoRoomBasicoUi$1$2$1$2$1$1.class
+|   |   |   |               |       |       Cap13RoomBancoLocalKt$ConteudoRoomBasicoUi$1$2$1$2$1$2.class
+|   |   |   |               |       |       Cap13RoomBancoLocalKt$ConteudoRoomBasicoUi$1$2$1$2$1$3$1$1.class
+|   |   |   |               |       |       Cap13RoomBancoLocalKt$ConteudoRoomBasicoUi$1$2$1$2$1$3.class
+|   |   |   |               |       |       Cap13RoomBancoLocalKt$ConteudoRoomBasicoUi$1$2$1$2$1$4$1$1.class
+|   |   |   |               |       |       Cap13RoomBancoLocalKt$ConteudoRoomBasicoUi$1$2$1$2$1$4.class
+|   |   |   |               |       |       Cap13RoomBancoLocalKt$ConteudoRoomBasicoUi$1$2$1$2$1.class
+|   |   |   |               |       |       Cap13RoomBancoLocalKt$ConteudoRoomBasicoUi$lambda$3$1$0$$inlined$items$default$1.class
+|   |   |   |               |       |       Cap13RoomBancoLocalKt$ConteudoRoomBasicoUi$lambda$3$1$0$$inlined$items$default$2.class
+|   |   |   |               |       |       Cap13RoomBancoLocalKt$ConteudoRoomBasicoUi$lambda$3$1$0$$inlined$items$default$3.class
+|   |   |   |               |       |       Cap13RoomBancoLocalKt$ConteudoRoomBasicoUi$lambda$3$1$0$$inlined$items$default$4.class
+|   |   |   |               |       |       Cap13RoomBancoLocalKt.class
+|   |   |   |               |       |       Cap14MetaViewModel$1.class
+|   |   |   |               |       |       Cap14MetaViewModel$adicionar$1.class
+|   |   |   |               |       |       Cap14MetaViewModel$alternar$1.class
+|   |   |   |               |       |       Cap14MetaViewModel$remover$1.class
+|   |   |   |               |       |       Cap14MetaViewModel.class
+|   |   |   |               |       |       Cap14RepositoryViewModelKt$ConteudoRepositoryUi$1$2$1$2$1$1.class
+|   |   |   |               |       |       Cap14RepositoryViewModelKt$ConteudoRepositoryUi$1$2$1$2$1$2.class
+|   |   |   |               |       |       Cap14RepositoryViewModelKt$ConteudoRepositoryUi$1$2$1$2$1$3$1$1.class
+|   |   |   |               |       |       Cap14RepositoryViewModelKt$ConteudoRepositoryUi$1$2$1$2$1$3.class
+|   |   |   |               |       |       Cap14RepositoryViewModelKt$ConteudoRepositoryUi$1$2$1$2$1$4$1$1.class
+|   |   |   |               |       |       Cap14RepositoryViewModelKt$ConteudoRepositoryUi$1$2$1$2$1$4.class
+|   |   |   |               |       |       Cap14RepositoryViewModelKt$ConteudoRepositoryUi$1$2$1$2$1.class
+|   |   |   |               |       |       Cap14RepositoryViewModelKt$ConteudoRepositoryUi$lambda$3$1$0$$inlined$items$default$1.class
+|   |   |   |               |       |       Cap14RepositoryViewModelKt$ConteudoRepositoryUi$lambda$3$1$0$$inlined$items$default$2.class
+|   |   |   |               |       |       Cap14RepositoryViewModelKt$ConteudoRepositoryUi$lambda$3$1$0$$inlined$items$default$3.class
+|   |   |   |               |       |       Cap14RepositoryViewModelKt$ConteudoRepositoryUi$lambda$3$1$0$$inlined$items$default$4.class
+|   |   |   |               |       |       Cap14RepositoryViewModelKt.class
+|   |   |   |               |       |       Cap15AnimacaoProgressoKt.class
+|   |   |   |               |       |       Cap16CameraXComprovanteKt$Cap16CameraXComprovante$3$4$1$1.class
+|   |   |   |               |       |       Cap16CameraXComprovanteKt$Cap16CameraXComprovante$lambda$15$2$0$$inlined$onDispose$1.class
+|   |   |   |               |       |       Cap16CameraXComprovanteKt.class
+|   |   |   |               |       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$10$2$1$4$1$1.class
+|   |   |   |               |       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$5$1$1$1$1$4$1$2$1$1.class
+|   |   |   |               |       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$5$1$1$1$1$4$1$2$2$1.class
+|   |   |   |               |       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$5$1$1$1$1$4$1$2$2$2.class
+|   |   |   |               |       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$5$1$1$1$1$4$1$2$2$3$1$1.class
+|   |   |   |               |       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$5$1$1$1$1$4$1$2$2$3.class
+|   |   |   |               |       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$5$1$1$1$1$4$1$2$2$4$1$1.class
+|   |   |   |               |       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$5$1$1$1$1$4$1$2$2$4.class
+|   |   |   |               |       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$5$1$1$1$1$4$1$2$2.class
+|   |   |   |               |       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$5$1$1$2$1$1$1$2$1.class
+|   |   |   |               |       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$7$1$1$1.class
+|   |   |   |               |       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$lambda$24$0$0$0$0$3$0$$inlined$items$default$1.class
+|   |   |   |               |       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$lambda$24$0$0$0$0$3$0$$inlined$items$default$2.class
+|   |   |   |               |       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$lambda$24$0$0$0$0$3$0$$inlined$items$default$3.class
+|   |   |   |               |       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$lambda$24$0$0$0$0$3$0$$inlined$items$default$4.class
+|   |   |   |               |       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$lambda$24$0$0$1$3$0$0$$inlined$items$default$1.class
+|   |   |   |               |       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$lambda$24$0$0$1$3$0$0$$inlined$items$default$2.class
+|   |   |   |               |       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$lambda$24$0$0$1$3$0$0$$inlined$items$default$3.class
+|   |   |   |               |       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$lambda$24$0$0$1$3$0$0$$inlined$items$default$4.class
+|   |   |   |               |       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$lambda$24$0$0$1$3$0$0$$inlined$items$default$5.class
+|   |   |   |               |       |       Cap17AppMetaFocoKt.class
+|   |   |   |               |       |       Cap18MetaFocoComCameraKt$TelaCapturaComprovante$2$1$5$1$1.class
+|   |   |   |               |       |       Cap18MetaFocoComCameraKt$TelaCapturaComprovante$lambda$11$0$2$0$$inlined$onDispose$1.class
+|   |   |   |               |       |       Cap18MetaFocoComCameraKt.class
+|   |   |   |               |       |       ComposableSingletons$Cap01TextoKt.class
+|   |   |   |               |       |       ComposableSingletons$Cap02ColumnRowKt.class
+|   |   |   |               |       |       ComposableSingletons$Cap03BotaoIconeKt.class
+|   |   |   |               |       |       ComposableSingletons$Cap04CampoTextoKt.class
+|   |   |   |               |       |       ComposableSingletons$Cap05SwitchCheckboxKt.class
+|   |   |   |               |       |       ComposableSingletons$Cap06CardLazyColumnKt.class
+|   |   |   |               |       |       ComposableSingletons$Cap07LazyVerticalGridKt.class
+|   |   |   |               |       |       ComposableSingletons$Cap08ScaffoldBarraKt.class
+|   |   |   |               |       |       ComposableSingletons$Cap09DialogModalSheetKt.class
+|   |   |   |               |       |       ComposableSingletons$Cap10NavegacaoKt.class
+|   |   |   |               |       |       ComposableSingletons$Cap11ViewModelEstadoKt.class
+|   |   |   |               |       |       ComposableSingletons$Cap12DataStorePrefsKt.class
+|   |   |   |               |       |       ComposableSingletons$Cap13RoomBancoLocalKt.class
+|   |   |   |               |       |       ComposableSingletons$Cap14RepositoryViewModelKt.class
+|   |   |   |               |       |       ComposableSingletons$Cap15AnimacaoProgressoKt.class
+|   |   |   |               |       |       ComposableSingletons$Cap16CameraXComprovanteKt.class
+|   |   |   |               |       |       ComposableSingletons$Cap17AppMetaFocoKt.class
+|   |   |   |               |       |       ComposableSingletons$Cap18MetaFocoComCameraKt.class
+|   |   |   |               |       |       MetaFocoFinalViewModel$1.class
+|   |   |   |               |       |       MetaFocoFinalViewModel$adicionar$1.class
+|   |   |   |               |       |       MetaFocoFinalViewModel$alternar$1.class
+|   |   |   |               |       |       MetaFocoFinalViewModel$anexarFoto$1.class
+|   |   |   |               |       |       MetaFocoFinalViewModel$remover$1.class
+|   |   |   |               |       |       MetaFocoFinalViewModel$salvarMinutos$1.class
+|   |   |   |               |       |       MetaFocoFinalViewModel.class
+|   |   |   |               |       |       MetaSimples.class
+|   |   |   |               |       |       PainelCategoria.class
+|   |   |   |               |       |       Rotas.class
+|   |   |   |               |       |       RotasMetaFoco.class
+|   |   |   |               |       |       
+|   |   |   |               |       +---dados
+|   |   |   |               |       |       MetaDao.class
+|   |   |   |               |       |       MetaDao_Impl$1.class
+|   |   |   |               |       |       MetaDao_Impl$2.class
+|   |   |   |               |       |       MetaDao_Impl$Companion.class
+|   |   |   |               |       |       MetaDao_Impl.class
+|   |   |   |               |       |       MetaEntity.class
+|   |   |   |               |       |       MetaFocoDatabase$Companion.class
+|   |   |   |               |       |       MetaFocoDatabase.class
+|   |   |   |               |       |       MetaFocoDatabase_Impl$createOpenDelegate$_openDelegate$1.class
+|   |   |   |               |       |       MetaFocoDatabase_Impl.class
+|   |   |   |               |       |       MetaRepository$semearSeVazio$1.class
+|   |   |   |               |       |       MetaRepository.class
+|   |   |   |               |       |       PreferenciasDataStoreKt.class
+|   |   |   |               |       |       PreferenciasMetaFoco$observarLembretes$$inlined$map$1$1.class
+|   |   |   |               |       |       PreferenciasMetaFoco$observarLembretes$$inlined$map$1$2$1.class
+|   |   |   |               |       |       PreferenciasMetaFoco$observarLembretes$$inlined$map$1$2.class
+|   |   |   |               |       |       PreferenciasMetaFoco$observarLembretes$$inlined$map$1.class
+|   |   |   |               |       |       PreferenciasMetaFoco$observarMinutos$$inlined$map$1$1.class
+|   |   |   |               |       |       PreferenciasMetaFoco$observarMinutos$$inlined$map$1$2$1.class
+|   |   |   |               |       |       PreferenciasMetaFoco$observarMinutos$$inlined$map$1$2.class
+|   |   |   |               |       |       PreferenciasMetaFoco$observarMinutos$$inlined$map$1.class
+|   |   |   |               |       |       PreferenciasMetaFoco$salvarLembretes$1.class
+|   |   |   |               |       |       PreferenciasMetaFoco$salvarLembretes$2.class
+|   |   |   |               |       |       PreferenciasMetaFoco$salvarMinutos$1.class
+|   |   |   |               |       |       PreferenciasMetaFoco$salvarMinutos$2.class
+|   |   |   |               |       |       PreferenciasMetaFoco.class
+|   |   |   |               |       |       
+|   |   |   |               |       +---modelo
+|   |   |   |               |       |       CapituloInfo.class
+|   |   |   |               |       |       CatalogoCapitulos.class
+|   |   |   |               |       |       ComposableSingletons$CatalogoCapitulosKt.class
+|   |   |   |               |       |       NivelCapitulo.class
+|   |   |   |               |       |       
+|   |   |   |               |       \---ui
+|   |   |   |               |           +---telas
+|   |   |   |               |           |       CapituloHostScreenKt.class
+|   |   |   |               |           |       ComposableSingletons$CapituloHostScreenKt.class
+|   |   |   |               |           |       ComposableSingletons$IndiceLivroScreenKt.class
+|   |   |   |               |           |       IndiceLivroScreenKt$IndiceLivroScreen$1$1$1$1$1$1$1$2$1$1.class
+|   |   |   |               |           |       IndiceLivroScreenKt$IndiceLivroScreen$1$1$1$1$1$1$1$2$2.class
+|   |   |   |               |           |       IndiceLivroScreenKt$IndiceLivroScreen$1$1$1$1$3$1$1.class
+|   |   |   |               |           |       IndiceLivroScreenKt$IndiceLivroScreen$lambda$4$0$0$0$$inlined$items$default$1.class
+|   |   |   |               |           |       IndiceLivroScreenKt$IndiceLivroScreen$lambda$4$0$0$0$$inlined$items$default$2.class
+|   |   |   |               |           |       IndiceLivroScreenKt$IndiceLivroScreen$lambda$4$0$0$0$$inlined$items$default$3.class
+|   |   |   |               |           |       IndiceLivroScreenKt$IndiceLivroScreen$lambda$4$0$0$0$$inlined$items$default$4.class
+|   |   |   |               |           |       IndiceLivroScreenKt$IndiceLivroScreen$lambda$4$0$0$0$0$0$0$$inlined$items$default$1.class
+|   |   |   |               |           |       IndiceLivroScreenKt$IndiceLivroScreen$lambda$4$0$0$0$0$0$0$$inlined$items$default$2.class
+|   |   |   |               |           |       IndiceLivroScreenKt$IndiceLivroScreen$lambda$4$0$0$0$0$0$0$$inlined$items$default$3.class
+|   |   |   |               |           |       IndiceLivroScreenKt$IndiceLivroScreen$lambda$4$0$0$0$0$0$0$$inlined$items$default$4.class
+|   |   |   |               |           |       IndiceLivroScreenKt$WhenMappings.class
+|   |   |   |               |           |       IndiceLivroScreenKt.class
+|   |   |   |               |           |       
+|   |   |   |               |           \---theme
+|   |   |   |               |                   ColorKt.class
+|   |   |   |               |                   ThemeKt.class
+|   |   |   |               |                   TypeKt.class
+|   |   |   |               |                   
+|   |   |   |               \---META-INF
+|   |   |   |                       app.kotlin_module
+|   |   |   |                       
+|   |   |   +---compatible_screen_manifest
+|   |   |   |   \---debug
+|   |   |   |       \---createDebugCompatibleScreenManifests
+|   |   |   |               output-metadata.json
+|   |   |   |               
+|   |   |   +---compiled_navigation_res
+|   |   |   |   \---debug
+|   |   |   |       \---compileDebugNavigationResources
+|   |   |   +---compile_and_runtime_r_class_jar
+|   |   |   |   \---debug
+|   |   |   |       \---processDebugResources
+|   |   |   |               R.jar
+|   |   |   |               
+|   |   |   +---compile_r_class_jar
+|   |   |   |   \---debug
+|   |   |   |       \---generateDebugRFile
+|   |   |   |               R.jar
+|   |   |   |               
+|   |   |   +---compile_symbol_list
+|   |   |   |   \---debug
+|   |   |   |       \---generateDebugRFile
+|   |   |   |               R.txt
+|   |   |   |               
+|   |   |   +---compressed_assets
+|   |   |   |   \---debug
+|   |   |   |       \---compressDebugAssets
+|   |   |   |           \---out
+|   |   |   +---data_binding_layout_info_type_merge
+|   |   |   |   \---debug
+|   |   |   |       \---mergeDebugResources
+|   |   |   |           \---out
+|   |   |   +---data_binding_layout_info_type_package
+|   |   |   |   \---debug
+|   |   |   |       \---packageDebugResources
+|   |   |   |           \---out
+|   |   |   +---desugar_graph
+|   |   |   |   \---debug
+|   |   |   |       \---dexBuilderDebug
+|   |   |   |           \---out
+|   |   |   |               +---currentProject
+|   |   |   |               |   +---dirs_bucket_0
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---dirs_bucket_1
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---dirs_bucket_2
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---dirs_bucket_3
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---jar_359f54391310ef1fdccdd2236ad35f820f053f1f071c8d1d0e856898e81de055_bucket_0
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---jar_359f54391310ef1fdccdd2236ad35f820f053f1f071c8d1d0e856898e81de055_bucket_1
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---jar_359f54391310ef1fdccdd2236ad35f820f053f1f071c8d1d0e856898e81de055_bucket_2
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   \---jar_359f54391310ef1fdccdd2236ad35f820f053f1f071c8d1d0e856898e81de055_bucket_3
+|   |   |   |               |           graph.bin
+|   |   |   |               |           
+|   |   |   |               +---externalLibs
+|   |   |   |               |   +---dirs_bucket_0
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---dirs_bucket_1
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---dirs_bucket_2
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   \---dirs_bucket_3
+|   |   |   |               |           graph.bin
+|   |   |   |               |           
+|   |   |   |               +---mixedScopes
+|   |   |   |               |   +---dirs_bucket_0
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---dirs_bucket_1
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   +---dirs_bucket_2
+|   |   |   |               |   |       graph.bin
+|   |   |   |               |   |       
+|   |   |   |               |   \---dirs_bucket_3
+|   |   |   |               |           graph.bin
+|   |   |   |               |           
+|   |   |   |               \---otherProjects
+|   |   |   |                   +---dirs_bucket_0
+|   |   |   |                   |       graph.bin
+|   |   |   |                   |       
+|   |   |   |                   +---dirs_bucket_1
+|   |   |   |                   |       graph.bin
+|   |   |   |                   |       
+|   |   |   |                   +---dirs_bucket_2
+|   |   |   |                   |       graph.bin
+|   |   |   |                   |       
+|   |   |   |                   \---dirs_bucket_3
+|   |   |   |                           graph.bin
+|   |   |   |                           
+|   |   |   +---dex
+|   |   |   |   \---debug
+|   |   |   |       +---mergeExtDexDebug
+|   |   |   |       |       classes.dex
+|   |   |   |       |       classes2.dex
+|   |   |   |       |       classes3.dex
+|   |   |   |       |       
+|   |   |   |       +---mergeLibDexDebug
+|   |   |   |       |   +---0
+|   |   |   |       |   +---1
+|   |   |   |       |   +---10
+|   |   |   |       |   +---11
+|   |   |   |       |   +---12
+|   |   |   |       |   +---13
+|   |   |   |       |   +---14
+|   |   |   |       |   +---15
+|   |   |   |       |   +---2
+|   |   |   |       |   +---3
+|   |   |   |       |   +---4
+|   |   |   |       |   +---5
+|   |   |   |       |   +---6
+|   |   |   |       |   +---7
+|   |   |   |       |   +---8
+|   |   |   |       |   \---9
+|   |   |   |       \---mergeProjectDexDebug
+|   |   |   |           +---0
+|   |   |   |           |       classes.dex
+|   |   |   |           |       
+|   |   |   |           +---1
+|   |   |   |           +---10
+|   |   |   |           |       classes.dex
+|   |   |   |           |       
+|   |   |   |           +---11
+|   |   |   |           |       classes.dex
+|   |   |   |           |       
+|   |   |   |           +---12
+|   |   |   |           +---13
+|   |   |   |           +---14
+|   |   |   |           |       classes.dex
+|   |   |   |           |       
+|   |   |   |           +---15
+|   |   |   |           +---2
+|   |   |   |           +---3
+|   |   |   |           +---4
+|   |   |   |           |       classes.dex
+|   |   |   |           |       
+|   |   |   |           +---5
+|   |   |   |           +---6
+|   |   |   |           +---7
+|   |   |   |           +---8
+|   |   |   |           |       classes.dex
+|   |   |   |           |       
+|   |   |   |           \---9
+|   |   |   +---dex_archive_input_jar_hashes
+|   |   |   |   \---debug
+|   |   |   |       \---dexBuilderDebug
+|   |   |   |               out
+|   |   |   |               
+|   |   |   +---dex_number_of_buckets_file
+|   |   |   |   \---debug
+|   |   |   |       \---dexBuilderDebug
+|   |   |   |               out
+|   |   |   |               
+|   |   |   +---duplicate_classes_check
+|   |   |   |   \---debug
+|   |   |   |       \---checkDebugDuplicateClasses
+|   |   |   +---external_file_lib_dex_archives
+|   |   |   |   \---debug
+|   |   |   |       \---desugarDebugFileDependencies
+|   |   |   +---external_libs_dex_archive
+|   |   |   |   \---debug
+|   |   |   |       \---dexBuilderDebug
+|   |   |   |           \---out
+|   |   |   +---external_libs_dex_archive_with_artifact_transforms
+|   |   |   |   \---debug
+|   |   |   |       \---dexBuilderDebug
+|   |   |   |           \---out
+|   |   |   +---incremental
+|   |   |   |   +---debug
+|   |   |   |   |   +---mergeDebugResources
+|   |   |   |   |   |   |   compile-file-map.properties
+|   |   |   |   |   |   |   merger.xml
+|   |   |   |   |   |   |   
+|   |   |   |   |   |   +---merged.dir
+|   |   |   |   |   |   |   +---values
+|   |   |   |   |   |   |   |       values.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-af
+|   |   |   |   |   |   |   |       values-af.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-am
+|   |   |   |   |   |   |   |       values-am.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-ar
+|   |   |   |   |   |   |   |       values-ar.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-as
+|   |   |   |   |   |   |   |       values-as.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-az
+|   |   |   |   |   |   |   |       values-az.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-b+sr+Latn
+|   |   |   |   |   |   |   |       values-b+sr+Latn.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-be
+|   |   |   |   |   |   |   |       values-be.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-bg
+|   |   |   |   |   |   |   |       values-bg.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-bn
+|   |   |   |   |   |   |   |       values-bn.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-bs
+|   |   |   |   |   |   |   |       values-bs.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-ca
+|   |   |   |   |   |   |   |       values-ca.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-cs
+|   |   |   |   |   |   |   |       values-cs.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-da
+|   |   |   |   |   |   |   |       values-da.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-de
+|   |   |   |   |   |   |   |       values-de.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-el
+|   |   |   |   |   |   |   |       values-el.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-en-rAU
+|   |   |   |   |   |   |   |       values-en-rAU.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-en-rCA
+|   |   |   |   |   |   |   |       values-en-rCA.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-en-rGB
+|   |   |   |   |   |   |   |       values-en-rGB.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-en-rIN
+|   |   |   |   |   |   |   |       values-en-rIN.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-en-rXC
+|   |   |   |   |   |   |   |       values-en-rXC.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-es
+|   |   |   |   |   |   |   |       values-es.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-es-rUS
+|   |   |   |   |   |   |   |       values-es-rUS.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-et
+|   |   |   |   |   |   |   |       values-et.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-eu
+|   |   |   |   |   |   |   |       values-eu.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-fa
+|   |   |   |   |   |   |   |       values-fa.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-fi
+|   |   |   |   |   |   |   |       values-fi.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-fr
+|   |   |   |   |   |   |   |       values-fr.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-fr-rCA
+|   |   |   |   |   |   |   |       values-fr-rCA.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-gl
+|   |   |   |   |   |   |   |       values-gl.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-gu
+|   |   |   |   |   |   |   |       values-gu.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-h720dp-v13
+|   |   |   |   |   |   |   |       values-h720dp-v13.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-hdpi-v4
+|   |   |   |   |   |   |   |       values-hdpi-v4.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-hi
+|   |   |   |   |   |   |   |       values-hi.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-hr
+|   |   |   |   |   |   |   |       values-hr.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-hu
+|   |   |   |   |   |   |   |       values-hu.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-hy
+|   |   |   |   |   |   |   |       values-hy.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-in
+|   |   |   |   |   |   |   |       values-in.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-is
+|   |   |   |   |   |   |   |       values-is.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-it
+|   |   |   |   |   |   |   |       values-it.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-iw
+|   |   |   |   |   |   |   |       values-iw.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-ja
+|   |   |   |   |   |   |   |       values-ja.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-ka
+|   |   |   |   |   |   |   |       values-ka.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-kk
+|   |   |   |   |   |   |   |       values-kk.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-km
+|   |   |   |   |   |   |   |       values-km.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-kn
+|   |   |   |   |   |   |   |       values-kn.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-ko
+|   |   |   |   |   |   |   |       values-ko.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-ky
+|   |   |   |   |   |   |   |       values-ky.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-land
+|   |   |   |   |   |   |   |       values-land.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-large-v4
+|   |   |   |   |   |   |   |       values-large-v4.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-ldltr-v21
+|   |   |   |   |   |   |   |       values-ldltr-v21.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-lo
+|   |   |   |   |   |   |   |       values-lo.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-lt
+|   |   |   |   |   |   |   |       values-lt.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-lv
+|   |   |   |   |   |   |   |       values-lv.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-mk
+|   |   |   |   |   |   |   |       values-mk.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-ml
+|   |   |   |   |   |   |   |       values-ml.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-mn
+|   |   |   |   |   |   |   |       values-mn.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-mr
+|   |   |   |   |   |   |   |       values-mr.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-ms
+|   |   |   |   |   |   |   |       values-ms.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-my
+|   |   |   |   |   |   |   |       values-my.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-nb
+|   |   |   |   |   |   |   |       values-nb.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-ne
+|   |   |   |   |   |   |   |       values-ne.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-night-v8
+|   |   |   |   |   |   |   |       values-night-v8.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-nl
+|   |   |   |   |   |   |   |       values-nl.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-or
+|   |   |   |   |   |   |   |       values-or.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-pa
+|   |   |   |   |   |   |   |       values-pa.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-pl
+|   |   |   |   |   |   |   |       values-pl.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-port
+|   |   |   |   |   |   |   |       values-port.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-pt
+|   |   |   |   |   |   |   |       values-pt.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-pt-rBR
+|   |   |   |   |   |   |   |       values-pt-rBR.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-pt-rPT
+|   |   |   |   |   |   |   |       values-pt-rPT.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-ro
+|   |   |   |   |   |   |   |       values-ro.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-ru
+|   |   |   |   |   |   |   |       values-ru.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-si
+|   |   |   |   |   |   |   |       values-si.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-sk
+|   |   |   |   |   |   |   |       values-sk.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-sl
+|   |   |   |   |   |   |   |       values-sl.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-sq
+|   |   |   |   |   |   |   |       values-sq.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-sr
+|   |   |   |   |   |   |   |       values-sr.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-sv
+|   |   |   |   |   |   |   |       values-sv.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-sw
+|   |   |   |   |   |   |   |       values-sw.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-sw600dp-v13
+|   |   |   |   |   |   |   |       values-sw600dp-v13.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-ta
+|   |   |   |   |   |   |   |       values-ta.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-te
+|   |   |   |   |   |   |   |       values-te.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-th
+|   |   |   |   |   |   |   |       values-th.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-tl
+|   |   |   |   |   |   |   |       values-tl.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-tr
+|   |   |   |   |   |   |   |       values-tr.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-uk
+|   |   |   |   |   |   |   |       values-uk.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-ur
+|   |   |   |   |   |   |   |       values-ur.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-uz
+|   |   |   |   |   |   |   |       values-uz.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-v16
+|   |   |   |   |   |   |   |       values-v16.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-v17
+|   |   |   |   |   |   |   |       values-v17.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-v18
+|   |   |   |   |   |   |   |       values-v18.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-v21
+|   |   |   |   |   |   |   |       values-v21.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-v22
+|   |   |   |   |   |   |   |       values-v22.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-v23
+|   |   |   |   |   |   |   |       values-v23.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-v24
+|   |   |   |   |   |   |   |       values-v24.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-v25
+|   |   |   |   |   |   |   |       values-v25.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-v26
+|   |   |   |   |   |   |   |       values-v26.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-v28
+|   |   |   |   |   |   |   |       values-v28.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-v30
+|   |   |   |   |   |   |   |       values-v30.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-vi
+|   |   |   |   |   |   |   |       values-vi.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-watch-v20
+|   |   |   |   |   |   |   |       values-watch-v20.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-watch-v21
+|   |   |   |   |   |   |   |       values-watch-v21.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-xlarge-v4
+|   |   |   |   |   |   |   |       values-xlarge-v4.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-zh-rCN
+|   |   |   |   |   |   |   |       values-zh-rCN.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-zh-rHK
+|   |   |   |   |   |   |   |       values-zh-rHK.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   +---values-zh-rTW
+|   |   |   |   |   |   |   |       values-zh-rTW.xml
+|   |   |   |   |   |   |   |       
+|   |   |   |   |   |   |   \---values-zu
+|   |   |   |   |   |   |           values-zu.xml
+|   |   |   |   |   |   |           
+|   |   |   |   |   |   \---stripped.dir
+|   |   |   |   |   \---packageDebugResources
+|   |   |   |   |       |   compile-file-map.properties
+|   |   |   |   |       |   merger.xml
+|   |   |   |   |       |   
+|   |   |   |   |       +---merged.dir
+|   |   |   |   |       |   \---values
+|   |   |   |   |       |           values.xml
+|   |   |   |   |       |           
+|   |   |   |   |       \---stripped.dir
+|   |   |   |   +---debug-mergeJavaRes
+|   |   |   |   |   |   merge-state
+|   |   |   |   |   |   
+|   |   |   |   |   \---zip-cache
+|   |   |   |   |           ++4ed6lGNffNPURNlBQMlQ==
+|   |   |   |   |           +HcVZcJqPu5PuszjRtv3lA==
+|   |   |   |   |           +zmF8xJ63vgKb5rWlCTLGw==
+|   |   |   |   |           15hDk1mxqY3vswgYYyDh2A==
+|   |   |   |   |           1e1XPPt1IbLGtJzw7ez6ww==
+|   |   |   |   |           1KeW+aq15GZOdTy1xy2u3Q==
+|   |   |   |   |           1KsX_efDiV3T8O8WzvMF8Q==
+|   |   |   |   |           28Px03x9g5bqy_S2rCtmMQ==
+|   |   |   |   |           2CSne8PsGubLN_9_cibVkw==
+|   |   |   |   |           2VyEzirxvetZAM4EAzLUjg==
+|   |   |   |   |           3leDaBBatXDxJnnToVOZbw==
+|   |   |   |   |           3NmSpkCk3HQhzEVa35PEpg==
+|   |   |   |   |           4+BmtjxWiggr5o3JJ2dh5w==
+|   |   |   |   |           47G5b1ose7YPIgtHfOiNJw==
+|   |   |   |   |           49R3tKpPliTB0v8C2PGBUw==
+|   |   |   |   |           4hF1uDEW6KHzA7Bnbb5jvA==
+|   |   |   |   |           5elqR1rydClk2fs_t7E0Pg==
+|   |   |   |   |           6ESfXJoPnOxP84HQBNsp1g==
+|   |   |   |   |           6nUCwuZl2kliXThBZKtkag==
+|   |   |   |   |           6UbRnu9YoIet6UwAzICU6g==
+|   |   |   |   |           7goWvd9ItSJ8bE0wNXCwgQ==
+|   |   |   |   |           7k4q7D5UWi5Vl3hKIIcf2Q==
+|   |   |   |   |           81e2ZJahnsaNzobMhY9ivw==
+|   |   |   |   |           8EkidAh6i6zYqVvBP9OBWw==
+|   |   |   |   |           8syE5+f_wJgXdsyassqC+Q==
+|   |   |   |   |           8urYtyT1MzYyUPiachMr+A==
+|   |   |   |   |           9DD5xv17+ARjwVTXxjCW1A==
+|   |   |   |   |           bplw+hBCeRi0CUbGMgfgKA==
+|   |   |   |   |           BwukR7HHKUllfQgHUZ15fA==
+|   |   |   |   |           cid9qoCJOV5ND0o+L2o0Zg==
+|   |   |   |   |           D+wMMnB+zGii1kMz3sNNVA==
+|   |   |   |   |           D8oAp3ISgNKoJ9d_ixX79Q==
+|   |   |   |   |           DbZ8WujKHTBqpqboG6LjyA==
+|   |   |   |   |           DDEot4dMEBK+Qv4P+Zd3IQ==
+|   |   |   |   |           dMh6V7zJAgYYyjEK4lBBdQ==
+|   |   |   |   |           dQDUC09iCfeBguE1HjujIg==
+|   |   |   |   |           D_qDsnSU0SxCQB8ffkX19w==
+|   |   |   |   |           ecfYpCiy9sQzGa+6gZvYVA==
+|   |   |   |   |           EKYnoE348ZZA008njr0CGA==
+|   |   |   |   |           eLkP7gBh0bS2qI3TdZi3RQ==
+|   |   |   |   |           Em8nnT3pSTw3JfrMioHrwA==
+|   |   |   |   |           fa2r+yitu_oTdFStSNXJtg==
+|   |   |   |   |           gd84mZjlSPIxYG_Hsf69QA==
+|   |   |   |   |           Gg34CA_xhNi2A7EAJn1FCQ==
+|   |   |   |   |           GjWKpqqNsYC7VKEnzKvzZA==
+|   |   |   |   |           GkK_TMTycg8tiM+iSDmHUQ==
+|   |   |   |   |           GnDdp5Aq6AME_EWqFm4rMA==
+|   |   |   |   |           GTrz9nFBYtMqlIKd82YFpg==
+|   |   |   |   |           ho23hEp1vtPOWHT7s9cZyw==
+|   |   |   |   |           hsxB9y7y4EGG_qd_Kqj6CA==
+|   |   |   |   |           i7uQPy74bMD95slRMhlGTQ==
+|   |   |   |   |           IbIOXzQ3HYFkYPmc2e1hig==
+|   |   |   |   |           ir3l8c3q1hsw1oij7kNptw==
+|   |   |   |   |           j7k8yZ0DOC9zZI62TvvMoA==
+|   |   |   |   |           jjoJ1gjHPoN89bI2xQC6YA==
+|   |   |   |   |           JtB8hREgG_3CzO1A2itOBQ==
+|   |   |   |   |           Jxc3Am3HvCmHqwoeBFw58w==
+|   |   |   |   |           kALbqPDiMb_BtRiDPyLMvw==
+|   |   |   |   |           KBfo3FQrUyFJjwHkF4xR0g==
+|   |   |   |   |           kHRIhoD0e085OEp2V2YYxA==
+|   |   |   |   |           KJU1A7oU2sSsm9Idzk_1Xg==
+|   |   |   |   |           kQE5dmG_k9GaK5wqxn1W6A==
+|   |   |   |   |           ktpS+Uxf6xv_lqICeC05hA==
+|   |   |   |   |           LCXZAtJ2C0w06q009Ukghw==
+|   |   |   |   |           lHwPbcz4cg5UTlK64whwhw==
+|   |   |   |   |           ll6k0kg21PsWn7NQK0erlQ==
+|   |   |   |   |           LLcxzu+_PtshQNi90SyaLw==
+|   |   |   |   |           LZ_1ThB8Ti670wXe_1evJQ==
+|   |   |   |   |           MK0fNviHowQ4vbZOKsnmqw==
+|   |   |   |   |           nahjWcjM98liY9X2PxRYdw==
+|   |   |   |   |           nNom8bGS2nzlH2NNqsS69A==
+|   |   |   |   |           OIPYdWWtFtSjriol6aingw==
+|   |   |   |   |           OkHJtfbgCHlezyF+l6WYXg==
+|   |   |   |   |           OrOnan0GGK+VOBiN1hKy4A==
+|   |   |   |   |           P6dXiyNjkWgh+G3G+LQI5g==
+|   |   |   |   |           P6VM3ad3l+TtU0cmAQmdpQ==
+|   |   |   |   |           pnd9SX5SpehZb8QxUu0JBw==
+|   |   |   |   |           QBLvCK0Z7FDEF4tmYjzWlw==
+|   |   |   |   |           QC1OOaPI6xihrFZiO0nIkQ==
+|   |   |   |   |           R7ND+4WymxZvH2SVVQPyRw==
+|   |   |   |   |           rsAzzv2eagF7q1mY9sxNwA==
+|   |   |   |   |           S64wYR23Yac0wRpxE+UUHA==
+|   |   |   |   |           sPM4LhKb_6PYhTt8SIYfhw==
+|   |   |   |   |           StaGSlRzgWhVBY6JBBXhAw==
+|   |   |   |   |           sw53bUJvczlnHR6bVnDOwQ==
+|   |   |   |   |           s_naE_z4KDmuC5S86KqPNQ==
+|   |   |   |   |           T+bMiQM6MgYWohR3idd_yw==
+|   |   |   |   |           tfo+8U8Nr99SnEoPsksjQA==
+|   |   |   |   |           TIVMYDX2YrM7xkg+KE0f1A==
+|   |   |   |   |           tnK1hHWoyWKzQpJeiih6QA==
+|   |   |   |   |           U4yodgVgV4yKFKr4SIRvbA==
+|   |   |   |   |           Uj76lEebnMoV_M9QV36cZw==
+|   |   |   |   |           UlsFWTHXeAf+1xdIBtK9dw==
+|   |   |   |   |           uOejsBLzVHeQHEqvWieHEg==
+|   |   |   |   |           V5FnNPloYrIM_VNGbpG5Rg==
+|   |   |   |   |           Vh9bmAIf3GkS8JxOhPoxxA==
+|   |   |   |   |           vYyK5T7zjgG7wCe5KxGF4g==
+|   |   |   |   |           w6blLdGRIvJqm0eZ93VD5Q==
+|   |   |   |   |           WPjsm00MYIn5PdCyAX9Qzw==
+|   |   |   |   |           WQ3KIKyV0LCN2R56dl5Jrg==
+|   |   |   |   |           WrXlnCnVWO0jfrm4L53Esw==
+|   |   |   |   |           xbeG1iFAdhFKkce5xcU8gw==
+|   |   |   |   |           xdwacXjwxW6XbLfpU_DRSw==
+|   |   |   |   |           yFSDL+lpcGLxXhXGyP5WUA==
+|   |   |   |   |           yhOweBcgQf_LsxvK2kYbCg==
+|   |   |   |   |           yibDREqn7V4jS1BeEeGMaQ==
+|   |   |   |   |           YrIz06_zKT5w1ouLDIP6qw==
+|   |   |   |   |           yS8Ay_jhTkE+8rTRI6nYLg==
+|   |   |   |   |           YufSGaegtB+1zUJ8Z888NQ==
+|   |   |   |   |           YV0nkwRfDmi3rPCkVB4ntw==
+|   |   |   |   |           Z1qv_tTeatF0ahsZJcQTpA==
+|   |   |   |   |           zGyJVH7LjtEro1py3kifgw==
+|   |   |   |   |           ZjygHjFOWQRx5e1hiF6e6g==
+|   |   |   |   |           zxwV_sUD5K+ELG3supCBIg==
+|   |   |   |   |           _n90PTPJLc9uZs8g8loGtQ==
+|   |   |   |   |           _YJUO30Y9V7gTEDZ78CdQw==
+|   |   |   |   |           _ZYW+uw2Jn8LRBTQJ4UBig==
+|   |   |   |   |           
+|   |   |   |   +---mergeDebugAssets
+|   |   |   |   |       merger.xml
+|   |   |   |   |       
+|   |   |   |   +---mergeDebugJniLibFolders
+|   |   |   |   |       merger.xml
+|   |   |   |   |       
+|   |   |   |   \---packageDebug
+|   |   |   |       \---tmp
+|   |   |   |           \---debug
+|   |   |   |               |   dex-renamer-state.txt
+|   |   |   |               |   
+|   |   |   |               \---zip-cache
+|   |   |   |                       androidResources
+|   |   |   |                       javaResources0
+|   |   |   |                       
+|   |   |   +---javac
+|   |   |   |   \---debug
+|   |   |   |       \---compileDebugJavaWithJavac
+|   |   |   |           \---classes
+|   |   |   |               \---com
+|   |   |   |                   \---example
+|   |   |   |                           BuildConfig.class
+|   |   |   |                           
+|   |   |   +---java_res
+|   |   |   |   \---debug
+|   |   |   |       \---processDebugJavaRes
+|   |   |   |           \---out
+|   |   |   |               +---com
+|   |   |   |               |   \---example
+|   |   |   |               |       +---capitulos
+|   |   |   |               |       +---dados
+|   |   |   |               |       +---modelo
+|   |   |   |               |       \---ui
+|   |   |   |               |           +---telas
+|   |   |   |               |           \---theme
+|   |   |   |               \---META-INF
+|   |   |   |                       app.kotlin_module
+|   |   |   |                       
+|   |   |   +---linked_resources_binary_format
+|   |   |   |   \---debug
+|   |   |   |       \---processDebugResources
+|   |   |   |               linked-resources-binary-format-debug.ap_
+|   |   |   |               output-metadata.json
+|   |   |   |               
+|   |   |   +---local_only_symbol_list
+|   |   |   |   \---debug
+|   |   |   |       \---parseDebugLocalResources
+|   |   |   |               R-def.txt
+|   |   |   |               
+|   |   |   +---manifest_merge_blame_file
+|   |   |   |   \---debug
+|   |   |   |       \---processDebugMainManifest
+|   |   |   |               manifest-merger-blame-debug-report.txt
+|   |   |   |               
+|   |   |   +---merged_java_res
+|   |   |   |   \---debug
+|   |   |   |       \---mergeDebugJavaResource
+|   |   |   |               base.jar
+|   |   |   |               
+|   |   |   +---merged_jni_libs
+|   |   |   |   \---debug
+|   |   |   |       \---mergeDebugJniLibFolders
+|   |   |   |           \---out
+|   |   |   +---merged_manifest
+|   |   |   |   \---debug
+|   |   |   |       \---processDebugMainManifest
+|   |   |   |               AndroidManifest.xml
+|   |   |   |               
+|   |   |   +---merged_manifests
+|   |   |   |   \---debug
+|   |   |   |       \---processDebugManifest
+|   |   |   |               AndroidManifest.xml
+|   |   |   |               output-metadata.json
+|   |   |   |               
+|   |   |   +---merged_native_libs
+|   |   |   |   \---debug
+|   |   |   |       \---mergeDebugNativeLibs
+|   |   |   |           \---out
+|   |   |   |               \---lib
+|   |   |   |                   +---arm64-v8a
+|   |   |   |                   |       libandroidx.graphics.path.so
+|   |   |   |                   |       libdatastore_shared_counter.so
+|   |   |   |                   |       libimage_processing_util_jni.so
+|   |   |   |                   |       libsurface_util_jni.so
+|   |   |   |                   |       
+|   |   |   |                   +---armeabi-v7a
+|   |   |   |                   |       libandroidx.graphics.path.so
+|   |   |   |                   |       libdatastore_shared_counter.so
+|   |   |   |                   |       libimage_processing_util_jni.so
+|   |   |   |                   |       libsurface_util_jni.so
+|   |   |   |                   |       
+|   |   |   |                   +---x86
+|   |   |   |                   |       libandroidx.graphics.path.so
+|   |   |   |                   |       libdatastore_shared_counter.so
+|   |   |   |                   |       libimage_processing_util_jni.so
+|   |   |   |                   |       libsurface_util_jni.so
+|   |   |   |                   |       
+|   |   |   |                   \---x86_64
+|   |   |   |                           libandroidx.graphics.path.so
+|   |   |   |                           libdatastore_shared_counter.so
+|   |   |   |                           libimage_processing_util_jni.so
+|   |   |   |                           libsurface_util_jni.so
+|   |   |   |                           
+|   |   |   +---merged_res
+|   |   |   |   \---debug
+|   |   |   |       \---mergeDebugResources
+|   |   |   |               drawable_app_icon_metafoco_1795527241436.jpg.flat
+|   |   |   |               drawable_ic_launcher_background.xml.flat
+|   |   |   |               drawable_ic_launcher_foreground.xml.flat
+|   |   |   |               mipmap-anydpi-v26_ic_launcher.xml.flat
+|   |   |   |               mipmap-anydpi-v26_ic_launcher_round.xml.flat
+|   |   |   |               mipmap-hdpi_ic_launcher.png.flat
+|   |   |   |               mipmap-hdpi_ic_launcher_round.png.flat
+|   |   |   |               mipmap-mdpi_ic_launcher.png.flat
+|   |   |   |               mipmap-mdpi_ic_launcher_round.png.flat
+|   |   |   |               mipmap-xhdpi_ic_launcher.png.flat
+|   |   |   |               mipmap-xhdpi_ic_launcher_round.png.flat
+|   |   |   |               mipmap-xxhdpi_ic_launcher.png.flat
+|   |   |   |               mipmap-xxhdpi_ic_launcher_round.png.flat
+|   |   |   |               mipmap-xxxhdpi_ic_launcher.png.flat
+|   |   |   |               mipmap-xxxhdpi_ic_launcher_round.png.flat
+|   |   |   |               values-af_values-af.arsc.flat
+|   |   |   |               values-am_values-am.arsc.flat
+|   |   |   |               values-ar_values-ar.arsc.flat
+|   |   |   |               values-as_values-as.arsc.flat
+|   |   |   |               values-az_values-az.arsc.flat
+|   |   |   |               values-b+sr+Latn_values-b+sr+Latn.arsc.flat
+|   |   |   |               values-be_values-be.arsc.flat
+|   |   |   |               values-bg_values-bg.arsc.flat
+|   |   |   |               values-bn_values-bn.arsc.flat
+|   |   |   |               values-bs_values-bs.arsc.flat
+|   |   |   |               values-ca_values-ca.arsc.flat
+|   |   |   |               values-cs_values-cs.arsc.flat
+|   |   |   |               values-da_values-da.arsc.flat
+|   |   |   |               values-de_values-de.arsc.flat
+|   |   |   |               values-el_values-el.arsc.flat
+|   |   |   |               values-en-rAU_values-en-rAU.arsc.flat
+|   |   |   |               values-en-rCA_values-en-rCA.arsc.flat
+|   |   |   |               values-en-rGB_values-en-rGB.arsc.flat
+|   |   |   |               values-en-rIN_values-en-rIN.arsc.flat
+|   |   |   |               values-en-rXC_values-en-rXC.arsc.flat
+|   |   |   |               values-es-rUS_values-es-rUS.arsc.flat
+|   |   |   |               values-es_values-es.arsc.flat
+|   |   |   |               values-et_values-et.arsc.flat
+|   |   |   |               values-eu_values-eu.arsc.flat
+|   |   |   |               values-fa_values-fa.arsc.flat
+|   |   |   |               values-fi_values-fi.arsc.flat
+|   |   |   |               values-fr-rCA_values-fr-rCA.arsc.flat
+|   |   |   |               values-fr_values-fr.arsc.flat
+|   |   |   |               values-gl_values-gl.arsc.flat
+|   |   |   |               values-gu_values-gu.arsc.flat
+|   |   |   |               values-h720dp-v13_values-h720dp-v13.arsc.flat
+|   |   |   |               values-hdpi-v4_values-hdpi-v4.arsc.flat
+|   |   |   |               values-hi_values-hi.arsc.flat
+|   |   |   |               values-hr_values-hr.arsc.flat
+|   |   |   |               values-hu_values-hu.arsc.flat
+|   |   |   |               values-hy_values-hy.arsc.flat
+|   |   |   |               values-in_values-in.arsc.flat
+|   |   |   |               values-is_values-is.arsc.flat
+|   |   |   |               values-it_values-it.arsc.flat
+|   |   |   |               values-iw_values-iw.arsc.flat
+|   |   |   |               values-ja_values-ja.arsc.flat
+|   |   |   |               values-ka_values-ka.arsc.flat
+|   |   |   |               values-kk_values-kk.arsc.flat
+|   |   |   |               values-km_values-km.arsc.flat
+|   |   |   |               values-kn_values-kn.arsc.flat
+|   |   |   |               values-ko_values-ko.arsc.flat
+|   |   |   |               values-ky_values-ky.arsc.flat
+|   |   |   |               values-land_values-land.arsc.flat
+|   |   |   |               values-large-v4_values-large-v4.arsc.flat
+|   |   |   |               values-ldltr-v21_values-ldltr-v21.arsc.flat
+|   |   |   |               values-lo_values-lo.arsc.flat
+|   |   |   |               values-lt_values-lt.arsc.flat
+|   |   |   |               values-lv_values-lv.arsc.flat
+|   |   |   |               values-mk_values-mk.arsc.flat
+|   |   |   |               values-ml_values-ml.arsc.flat
+|   |   |   |               values-mn_values-mn.arsc.flat
+|   |   |   |               values-mr_values-mr.arsc.flat
+|   |   |   |               values-ms_values-ms.arsc.flat
+|   |   |   |               values-my_values-my.arsc.flat
+|   |   |   |               values-nb_values-nb.arsc.flat
+|   |   |   |               values-ne_values-ne.arsc.flat
+|   |   |   |               values-night-v8_values-night-v8.arsc.flat
+|   |   |   |               values-nl_values-nl.arsc.flat
+|   |   |   |               values-or_values-or.arsc.flat
+|   |   |   |               values-pa_values-pa.arsc.flat
+|   |   |   |               values-pl_values-pl.arsc.flat
+|   |   |   |               values-port_values-port.arsc.flat
+|   |   |   |               values-pt-rBR_values-pt-rBR.arsc.flat
+|   |   |   |               values-pt-rPT_values-pt-rPT.arsc.flat
+|   |   |   |               values-pt_values-pt.arsc.flat
+|   |   |   |               values-ro_values-ro.arsc.flat
+|   |   |   |               values-ru_values-ru.arsc.flat
+|   |   |   |               values-si_values-si.arsc.flat
+|   |   |   |               values-sk_values-sk.arsc.flat
+|   |   |   |               values-sl_values-sl.arsc.flat
+|   |   |   |               values-sq_values-sq.arsc.flat
+|   |   |   |               values-sr_values-sr.arsc.flat
+|   |   |   |               values-sv_values-sv.arsc.flat
+|   |   |   |               values-sw600dp-v13_values-sw600dp-v13.arsc.flat
+|   |   |   |               values-sw_values-sw.arsc.flat
+|   |   |   |               values-ta_values-ta.arsc.flat
+|   |   |   |               values-te_values-te.arsc.flat
+|   |   |   |               values-th_values-th.arsc.flat
+|   |   |   |               values-tl_values-tl.arsc.flat
+|   |   |   |               values-tr_values-tr.arsc.flat
+|   |   |   |               values-uk_values-uk.arsc.flat
+|   |   |   |               values-ur_values-ur.arsc.flat
+|   |   |   |               values-uz_values-uz.arsc.flat
+|   |   |   |               values-v16_values-v16.arsc.flat
+|   |   |   |               values-v17_values-v17.arsc.flat
+|   |   |   |               values-v18_values-v18.arsc.flat
+|   |   |   |               values-v21_values-v21.arsc.flat
+|   |   |   |               values-v22_values-v22.arsc.flat
+|   |   |   |               values-v23_values-v23.arsc.flat
+|   |   |   |               values-v24_values-v24.arsc.flat
+|   |   |   |               values-v25_values-v25.arsc.flat
+|   |   |   |               values-v26_values-v26.arsc.flat
+|   |   |   |               values-v28_values-v28.arsc.flat
+|   |   |   |               values-v30_values-v30.arsc.flat
+|   |   |   |               values-vi_values-vi.arsc.flat
+|   |   |   |               values-watch-v20_values-watch-v20.arsc.flat
+|   |   |   |               values-watch-v21_values-watch-v21.arsc.flat
+|   |   |   |               values-xlarge-v4_values-xlarge-v4.arsc.flat
+|   |   |   |               values-zh-rCN_values-zh-rCN.arsc.flat
+|   |   |   |               values-zh-rHK_values-zh-rHK.arsc.flat
+|   |   |   |               values-zh-rTW_values-zh-rTW.arsc.flat
+|   |   |   |               values-zu_values-zu.arsc.flat
+|   |   |   |               values_values.arsc.flat
+|   |   |   |               xml_backup_rules.xml.flat
+|   |   |   |               xml_data_extraction_rules.xml.flat
+|   |   |   |               
+|   |   |   +---merged_res_blame_folder
+|   |   |   |   \---debug
+|   |   |   |       \---mergeDebugResources
+|   |   |   |           \---out
+|   |   |   |               +---multi-v2
+|   |   |   |               |       mergeDebugResources.json
+|   |   |   |               |       values-af.json
+|   |   |   |               |       values-am.json
+|   |   |   |               |       values-ar.json
+|   |   |   |               |       values-as.json
+|   |   |   |               |       values-az.json
+|   |   |   |               |       values-b+sr+Latn.json
+|   |   |   |               |       values-be.json
+|   |   |   |               |       values-bg.json
+|   |   |   |               |       values-bn.json
+|   |   |   |               |       values-bs.json
+|   |   |   |               |       values-ca.json
+|   |   |   |               |       values-cs.json
+|   |   |   |               |       values-da.json
+|   |   |   |               |       values-de.json
+|   |   |   |               |       values-el.json
+|   |   |   |               |       values-en-rAU.json
+|   |   |   |               |       values-en-rCA.json
+|   |   |   |               |       values-en-rGB.json
+|   |   |   |               |       values-en-rIN.json
+|   |   |   |               |       values-en-rXC.json
+|   |   |   |               |       values-es-rUS.json
+|   |   |   |               |       values-es.json
+|   |   |   |               |       values-et.json
+|   |   |   |               |       values-eu.json
+|   |   |   |               |       values-fa.json
+|   |   |   |               |       values-fi.json
+|   |   |   |               |       values-fr-rCA.json
+|   |   |   |               |       values-fr.json
+|   |   |   |               |       values-gl.json
+|   |   |   |               |       values-gu.json
+|   |   |   |               |       values-h720dp-v13.json
+|   |   |   |               |       values-hdpi-v4.json
+|   |   |   |               |       values-hi.json
+|   |   |   |               |       values-hr.json
+|   |   |   |               |       values-hu.json
+|   |   |   |               |       values-hy.json
+|   |   |   |               |       values-in.json
+|   |   |   |               |       values-is.json
+|   |   |   |               |       values-it.json
+|   |   |   |               |       values-iw.json
+|   |   |   |               |       values-ja.json
+|   |   |   |               |       values-ka.json
+|   |   |   |               |       values-kk.json
+|   |   |   |               |       values-km.json
+|   |   |   |               |       values-kn.json
+|   |   |   |               |       values-ko.json
+|   |   |   |               |       values-ky.json
+|   |   |   |               |       values-land.json
+|   |   |   |               |       values-large-v4.json
+|   |   |   |               |       values-ldltr-v21.json
+|   |   |   |               |       values-lo.json
+|   |   |   |               |       values-lt.json
+|   |   |   |               |       values-lv.json
+|   |   |   |               |       values-mk.json
+|   |   |   |               |       values-ml.json
+|   |   |   |               |       values-mn.json
+|   |   |   |               |       values-mr.json
+|   |   |   |               |       values-ms.json
+|   |   |   |               |       values-my.json
+|   |   |   |               |       values-nb.json
+|   |   |   |               |       values-ne.json
+|   |   |   |               |       values-night-v8.json
+|   |   |   |               |       values-nl.json
+|   |   |   |               |       values-or.json
+|   |   |   |               |       values-pa.json
+|   |   |   |               |       values-pl.json
+|   |   |   |               |       values-port.json
+|   |   |   |               |       values-pt-rBR.json
+|   |   |   |               |       values-pt-rPT.json
+|   |   |   |               |       values-pt.json
+|   |   |   |               |       values-ro.json
+|   |   |   |               |       values-ru.json
+|   |   |   |               |       values-si.json
+|   |   |   |               |       values-sk.json
+|   |   |   |               |       values-sl.json
+|   |   |   |               |       values-sq.json
+|   |   |   |               |       values-sr.json
+|   |   |   |               |       values-sv.json
+|   |   |   |               |       values-sw.json
+|   |   |   |               |       values-sw600dp-v13.json
+|   |   |   |               |       values-ta.json
+|   |   |   |               |       values-te.json
+|   |   |   |               |       values-th.json
+|   |   |   |               |       values-tl.json
+|   |   |   |               |       values-tr.json
+|   |   |   |               |       values-uk.json
+|   |   |   |               |       values-ur.json
+|   |   |   |               |       values-uz.json
+|   |   |   |               |       values-v16.json
+|   |   |   |               |       values-v17.json
+|   |   |   |               |       values-v18.json
+|   |   |   |               |       values-v21.json
+|   |   |   |               |       values-v22.json
+|   |   |   |               |       values-v23.json
+|   |   |   |               |       values-v24.json
+|   |   |   |               |       values-v25.json
+|   |   |   |               |       values-v26.json
+|   |   |   |               |       values-v28.json
+|   |   |   |               |       values-v30.json
+|   |   |   |               |       values-vi.json
+|   |   |   |               |       values-watch-v20.json
+|   |   |   |               |       values-watch-v21.json
+|   |   |   |               |       values-xlarge-v4.json
+|   |   |   |               |       values-zh-rCN.json
+|   |   |   |               |       values-zh-rHK.json
+|   |   |   |               |       values-zh-rTW.json
+|   |   |   |               |       values-zu.json
+|   |   |   |               |       values.json
+|   |   |   |               |       
+|   |   |   |               \---single
+|   |   |   |                       mergeDebugResources.json
+|   |   |   |                       
+|   |   |   +---merged_test_only_native_libs
+|   |   |   |   \---debug
+|   |   |   |       \---mergeDebugNativeLibs
+|   |   |   |           \---out
+|   |   |   +---mixed_scope_dex_archive
+|   |   |   |   \---debug
+|   |   |   |       \---dexBuilderDebug
+|   |   |   |           \---out
+|   |   |   +---navigation_json
+|   |   |   |   \---debug
+|   |   |   |       \---extractDeepLinksDebug
+|   |   |   |               navigation.json
+|   |   |   |               
+|   |   |   +---nested_resources_validation_report
+|   |   |   |   \---debug
+|   |   |   |       \---generateDebugResources
+|   |   |   |               nestedResourcesValidationReport.txt
+|   |   |   |               
+|   |   |   +---packaged_manifests
+|   |   |   |   \---debug
+|   |   |   |       \---processDebugManifestForPackage
+|   |   |   |               AndroidManifest.xml
+|   |   |   |               output-metadata.json
+|   |   |   |               
+|   |   |   +---packaged_res
+|   |   |   |   \---debug
+|   |   |   |       \---packageDebugResources
+|   |   |   |           +---drawable
+|   |   |   |           |       app_icon_metafoco_1795527241436.jpg
+|   |   |   |           |       ic_launcher_background.xml
+|   |   |   |           |       ic_launcher_foreground.xml
+|   |   |   |           |       
+|   |   |   |           +---mipmap-anydpi-v26
+|   |   |   |           |       ic_launcher.xml
+|   |   |   |           |       ic_launcher_round.xml
+|   |   |   |           |       
+|   |   |   |           +---mipmap-hdpi-v4
+|   |   |   |           |       ic_launcher.png
+|   |   |   |           |       ic_launcher_round.png
+|   |   |   |           |       
+|   |   |   |           +---mipmap-mdpi-v4
+|   |   |   |           |       ic_launcher.png
+|   |   |   |           |       ic_launcher_round.png
+|   |   |   |           |       
+|   |   |   |           +---mipmap-xhdpi-v4
+|   |   |   |           |       ic_launcher.png
+|   |   |   |           |       ic_launcher_round.png
+|   |   |   |           |       
+|   |   |   |           +---mipmap-xxhdpi-v4
+|   |   |   |           |       ic_launcher.png
+|   |   |   |           |       ic_launcher_round.png
+|   |   |   |           |       
+|   |   |   |           +---mipmap-xxxhdpi-v4
+|   |   |   |           |       ic_launcher.png
+|   |   |   |           |       ic_launcher_round.png
+|   |   |   |           |       
+|   |   |   |           +---values
+|   |   |   |           |       values.xml
+|   |   |   |           |       
+|   |   |   |           \---xml
+|   |   |   |                   backup_rules.xml
+|   |   |   |                   data_extraction_rules.xml
+|   |   |   |                   
+|   |   |   +---project_dex_archive
+|   |   |   |   \---debug
+|   |   |   |       \---dexBuilderDebug
+|   |   |   |           \---out
+|   |   |   |               |   1af23d3cf311a913607088955a804bccaceaee0f99206a18f7f145e7d6b72eca_0.jar
+|   |   |   |               |   1af23d3cf311a913607088955a804bccaceaee0f99206a18f7f145e7d6b72eca_1.jar
+|   |   |   |               |   1af23d3cf311a913607088955a804bccaceaee0f99206a18f7f145e7d6b72eca_2.jar
+|   |   |   |               |   1af23d3cf311a913607088955a804bccaceaee0f99206a18f7f145e7d6b72eca_3.jar
+|   |   |   |               |   
+|   |   |   |               \---com
+|   |   |   |                   \---example
+|   |   |   |                       |   BuildConfig.dex
+|   |   |   |                       |   ComposableSingletons$MainActivityKt.dex
+|   |   |   |                       |   MainActivity.dex
+|   |   |   |                       |   MainActivityKt.dex
+|   |   |   |                       |   
+|   |   |   |                       +---capitulos
+|   |   |   |                       |       Cap01TextoKt.dex
+|   |   |   |                       |       Cap02ColumnRowKt.dex
+|   |   |   |                       |       Cap03BotaoIconeKt.dex
+|   |   |   |                       |       Cap04CampoTextoKt.dex
+|   |   |   |                       |       Cap05SwitchCheckboxKt.dex
+|   |   |   |                       |       Cap06CardLazyColumnKt$Cap06CardLazyColumn$1$1$2$1$1.dex
+|   |   |   |                       |       Cap06CardLazyColumnKt$Cap06CardLazyColumn$1$1$2$2$1.dex
+|   |   |   |                       |       Cap06CardLazyColumnKt$Cap06CardLazyColumn$1$1$2$2$2.dex
+|   |   |   |                       |       Cap06CardLazyColumnKt$Cap06CardLazyColumn$1$1$2$2$3$1$1.dex
+|   |   |   |                       |       Cap06CardLazyColumnKt$Cap06CardLazyColumn$1$1$2$2$3.dex
+|   |   |   |                       |       Cap06CardLazyColumnKt$Cap06CardLazyColumn$1$1$2$2.dex
+|   |   |   |                       |       Cap06CardLazyColumnKt$Cap06CardLazyColumn$lambda$3$0$$inlined$items$default$1.dex
+|   |   |   |                       |       Cap06CardLazyColumnKt$Cap06CardLazyColumn$lambda$3$0$$inlined$items$default$2.dex
+|   |   |   |                       |       Cap06CardLazyColumnKt$Cap06CardLazyColumn$lambda$3$0$$inlined$items$default$3.dex
+|   |   |   |                       |       Cap06CardLazyColumnKt$Cap06CardLazyColumn$lambda$3$0$$inlined$items$default$4.dex
+|   |   |   |                       |       Cap06CardLazyColumnKt.dex
+|   |   |   |                       |       Cap07LazyVerticalGridKt$Cap07LazyVerticalGrid$1$1$1$2$1$1.dex
+|   |   |   |                       |       Cap07LazyVerticalGridKt$Cap07LazyVerticalGrid$1$1$1$2$2.dex
+|   |   |   |                       |       Cap07LazyVerticalGridKt$Cap07LazyVerticalGrid$lambda$4$0$0$$inlined$items$default$1.dex
+|   |   |   |                       |       Cap07LazyVerticalGridKt$Cap07LazyVerticalGrid$lambda$4$0$0$$inlined$items$default$2.dex
+|   |   |   |                       |       Cap07LazyVerticalGridKt$Cap07LazyVerticalGrid$lambda$4$0$0$$inlined$items$default$3.dex
+|   |   |   |                       |       Cap07LazyVerticalGridKt$Cap07LazyVerticalGrid$lambda$4$0$0$$inlined$items$default$4.dex
+|   |   |   |                       |       Cap07LazyVerticalGridKt$Cap07LazyVerticalGrid$lambda$4$0$0$$inlined$items$default$5.dex
+|   |   |   |                       |       Cap07LazyVerticalGridKt.dex
+|   |   |   |                       |       Cap08ScaffoldBarraKt$Cap08ScaffoldBarra$1$2$1$1$1.dex
+|   |   |   |                       |       Cap08ScaffoldBarraKt.dex
+|   |   |   |                       |       Cap09DialogModalSheetKt.dex
+|   |   |   |                       |       Cap10NavegacaoKt.dex
+|   |   |   |                       |       Cap11FocoViewModel.dex
+|   |   |   |                       |       Cap11ViewModelEstadoKt.dex
+|   |   |   |                       |       Cap12DataStorePrefsKt$Cap12DataStorePrefs$4$1$1.dex
+|   |   |   |                       |       Cap12DataStorePrefsKt$Cap12DataStorePrefs$5$1$1.dex
+|   |   |   |                       |       Cap12DataStorePrefsKt.dex
+|   |   |   |                       |       Cap13RoomBancoLocalKt$Cap13RoomBancoLocal$5$1$1.dex
+|   |   |   |                       |       Cap13RoomBancoLocalKt$Cap13RoomBancoLocal$6$1$1.dex
+|   |   |   |                       |       Cap13RoomBancoLocalKt$Cap13RoomBancoLocal$7$1$1.dex
+|   |   |   |                       |       Cap13RoomBancoLocalKt$ConteudoRoomBasicoUi$1$2$1$2$1$1.dex
+|   |   |   |                       |       Cap13RoomBancoLocalKt$ConteudoRoomBasicoUi$1$2$1$2$1$2.dex
+|   |   |   |                       |       Cap13RoomBancoLocalKt$ConteudoRoomBasicoUi$1$2$1$2$1$3$1$1.dex
+|   |   |   |                       |       Cap13RoomBancoLocalKt$ConteudoRoomBasicoUi$1$2$1$2$1$3.dex
+|   |   |   |                       |       Cap13RoomBancoLocalKt$ConteudoRoomBasicoUi$1$2$1$2$1$4$1$1.dex
+|   |   |   |                       |       Cap13RoomBancoLocalKt$ConteudoRoomBasicoUi$1$2$1$2$1$4.dex
+|   |   |   |                       |       Cap13RoomBancoLocalKt$ConteudoRoomBasicoUi$1$2$1$2$1.dex
+|   |   |   |                       |       Cap13RoomBancoLocalKt$ConteudoRoomBasicoUi$lambda$3$1$0$$inlined$items$default$1.dex
+|   |   |   |                       |       Cap13RoomBancoLocalKt$ConteudoRoomBasicoUi$lambda$3$1$0$$inlined$items$default$2.dex
+|   |   |   |                       |       Cap13RoomBancoLocalKt$ConteudoRoomBasicoUi$lambda$3$1$0$$inlined$items$default$3.dex
+|   |   |   |                       |       Cap13RoomBancoLocalKt$ConteudoRoomBasicoUi$lambda$3$1$0$$inlined$items$default$4.dex
+|   |   |   |                       |       Cap13RoomBancoLocalKt.dex
+|   |   |   |                       |       Cap14MetaViewModel$1.dex
+|   |   |   |                       |       Cap14MetaViewModel$adicionar$1.dex
+|   |   |   |                       |       Cap14MetaViewModel$alternar$1.dex
+|   |   |   |                       |       Cap14MetaViewModel$remover$1.dex
+|   |   |   |                       |       Cap14MetaViewModel.dex
+|   |   |   |                       |       Cap14RepositoryViewModelKt$ConteudoRepositoryUi$1$2$1$2$1$1.dex
+|   |   |   |                       |       Cap14RepositoryViewModelKt$ConteudoRepositoryUi$1$2$1$2$1$2.dex
+|   |   |   |                       |       Cap14RepositoryViewModelKt$ConteudoRepositoryUi$1$2$1$2$1$3$1$1.dex
+|   |   |   |                       |       Cap14RepositoryViewModelKt$ConteudoRepositoryUi$1$2$1$2$1$3.dex
+|   |   |   |                       |       Cap14RepositoryViewModelKt$ConteudoRepositoryUi$1$2$1$2$1$4$1$1.dex
+|   |   |   |                       |       Cap14RepositoryViewModelKt$ConteudoRepositoryUi$1$2$1$2$1$4.dex
+|   |   |   |                       |       Cap14RepositoryViewModelKt$ConteudoRepositoryUi$1$2$1$2$1.dex
+|   |   |   |                       |       Cap14RepositoryViewModelKt$ConteudoRepositoryUi$lambda$3$1$0$$inlined$items$default$1.dex
+|   |   |   |                       |       Cap14RepositoryViewModelKt$ConteudoRepositoryUi$lambda$3$1$0$$inlined$items$default$2.dex
+|   |   |   |                       |       Cap14RepositoryViewModelKt$ConteudoRepositoryUi$lambda$3$1$0$$inlined$items$default$3.dex
+|   |   |   |                       |       Cap14RepositoryViewModelKt$ConteudoRepositoryUi$lambda$3$1$0$$inlined$items$default$4.dex
+|   |   |   |                       |       Cap14RepositoryViewModelKt.dex
+|   |   |   |                       |       Cap15AnimacaoProgressoKt.dex
+|   |   |   |                       |       Cap16CameraXComprovanteKt$Cap16CameraXComprovante$3$4$1$1.dex
+|   |   |   |                       |       Cap16CameraXComprovanteKt$Cap16CameraXComprovante$lambda$15$2$0$$inlined$onDispose$1.dex
+|   |   |   |                       |       Cap16CameraXComprovanteKt.dex
+|   |   |   |                       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$10$2$1$4$1$1.dex
+|   |   |   |                       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$5$1$1$1$1$4$1$2$1$1.dex
+|   |   |   |                       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$5$1$1$1$1$4$1$2$2$1.dex
+|   |   |   |                       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$5$1$1$1$1$4$1$2$2$2.dex
+|   |   |   |                       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$5$1$1$1$1$4$1$2$2$3$1$1.dex
+|   |   |   |                       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$5$1$1$1$1$4$1$2$2$3.dex
+|   |   |   |                       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$5$1$1$1$1$4$1$2$2$4$1$1.dex
+|   |   |   |                       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$5$1$1$1$1$4$1$2$2$4.dex
+|   |   |   |                       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$5$1$1$1$1$4$1$2$2.dex
+|   |   |   |                       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$5$1$1$2$1$1$1$2$1.dex
+|   |   |   |                       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$7$1$1$1.dex
+|   |   |   |                       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$lambda$24$0$0$0$0$3$0$$inlined$items$default$1.dex
+|   |   |   |                       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$lambda$24$0$0$0$0$3$0$$inlined$items$default$2.dex
+|   |   |   |                       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$lambda$24$0$0$0$0$3$0$$inlined$items$default$3.dex
+|   |   |   |                       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$lambda$24$0$0$0$0$3$0$$inlined$items$default$4.dex
+|   |   |   |                       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$lambda$24$0$0$1$3$0$0$$inlined$items$default$1.dex
+|   |   |   |                       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$lambda$24$0$0$1$3$0$0$$inlined$items$default$2.dex
+|   |   |   |                       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$lambda$24$0$0$1$3$0$0$$inlined$items$default$3.dex
+|   |   |   |                       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$lambda$24$0$0$1$3$0$0$$inlined$items$default$4.dex
+|   |   |   |                       |       Cap17AppMetaFocoKt$ConteudoFinalMetaFoco$lambda$24$0$0$1$3$0$0$$inlined$items$default$5.dex
+|   |   |   |                       |       Cap17AppMetaFocoKt.dex
+|   |   |   |                       |       Cap18MetaFocoComCameraKt$TelaCapturaComprovante$2$1$5$1$1.dex
+|   |   |   |                       |       Cap18MetaFocoComCameraKt$TelaCapturaComprovante$lambda$11$0$2$0$$inlined$onDispose$1.dex
+|   |   |   |                       |       Cap18MetaFocoComCameraKt.dex
+|   |   |   |                       |       ComposableSingletons$Cap01TextoKt.dex
+|   |   |   |                       |       ComposableSingletons$Cap02ColumnRowKt.dex
+|   |   |   |                       |       ComposableSingletons$Cap03BotaoIconeKt.dex
+|   |   |   |                       |       ComposableSingletons$Cap04CampoTextoKt.dex
+|   |   |   |                       |       ComposableSingletons$Cap05SwitchCheckboxKt.dex
+|   |   |   |                       |       ComposableSingletons$Cap06CardLazyColumnKt.dex
+|   |   |   |                       |       ComposableSingletons$Cap07LazyVerticalGridKt.dex
+|   |   |   |                       |       ComposableSingletons$Cap08ScaffoldBarraKt.dex
+|   |   |   |                       |       ComposableSingletons$Cap09DialogModalSheetKt.dex
+|   |   |   |                       |       ComposableSingletons$Cap10NavegacaoKt.dex
+|   |   |   |                       |       ComposableSingletons$Cap11ViewModelEstadoKt.dex
+|   |   |   |                       |       ComposableSingletons$Cap12DataStorePrefsKt.dex
+|   |   |   |                       |       ComposableSingletons$Cap13RoomBancoLocalKt.dex
+|   |   |   |                       |       ComposableSingletons$Cap14RepositoryViewModelKt.dex
+|   |   |   |                       |       ComposableSingletons$Cap15AnimacaoProgressoKt.dex
+|   |   |   |                       |       ComposableSingletons$Cap16CameraXComprovanteKt.dex
+|   |   |   |                       |       ComposableSingletons$Cap17AppMetaFocoKt.dex
+|   |   |   |                       |       ComposableSingletons$Cap18MetaFocoComCameraKt.dex
+|   |   |   |                       |       MetaFocoFinalViewModel$1.dex
+|   |   |   |                       |       MetaFocoFinalViewModel$adicionar$1.dex
+|   |   |   |                       |       MetaFocoFinalViewModel$alternar$1.dex
+|   |   |   |                       |       MetaFocoFinalViewModel$anexarFoto$1.dex
+|   |   |   |                       |       MetaFocoFinalViewModel$remover$1.dex
+|   |   |   |                       |       MetaFocoFinalViewModel$salvarMinutos$1.dex
+|   |   |   |                       |       MetaFocoFinalViewModel.dex
+|   |   |   |                       |       MetaSimples.dex
+|   |   |   |                       |       PainelCategoria.dex
+|   |   |   |                       |       Rotas.dex
+|   |   |   |                       |       RotasMetaFoco.dex
+|   |   |   |                       |       
+|   |   |   |                       +---dados
+|   |   |   |                       |       MetaDao.dex
+|   |   |   |                       |       MetaDao_Impl$1.dex
+|   |   |   |                       |       MetaDao_Impl$2.dex
+|   |   |   |                       |       MetaDao_Impl$Companion.dex
+|   |   |   |                       |       MetaDao_Impl.dex
+|   |   |   |                       |       MetaEntity.dex
+|   |   |   |                       |       MetaFocoDatabase$Companion.dex
+|   |   |   |                       |       MetaFocoDatabase.dex
+|   |   |   |                       |       MetaFocoDatabase_Impl$createOpenDelegate$_openDelegate$1.dex
+|   |   |   |                       |       MetaFocoDatabase_Impl.dex
+|   |   |   |                       |       MetaRepository$semearSeVazio$1.dex
+|   |   |   |                       |       MetaRepository.dex
+|   |   |   |                       |       PreferenciasDataStoreKt.dex
+|   |   |   |                       |       PreferenciasMetaFoco$observarLembretes$$inlined$map$1$1.dex
+|   |   |   |                       |       PreferenciasMetaFoco$observarLembretes$$inlined$map$1$2$1.dex
+|   |   |   |                       |       PreferenciasMetaFoco$observarLembretes$$inlined$map$1$2.dex
+|   |   |   |                       |       PreferenciasMetaFoco$observarLembretes$$inlined$map$1.dex
+|   |   |   |                       |       PreferenciasMetaFoco$observarMinutos$$inlined$map$1$1.dex
+|   |   |   |                       |       PreferenciasMetaFoco$observarMinutos$$inlined$map$1$2$1.dex
+|   |   |   |                       |       PreferenciasMetaFoco$observarMinutos$$inlined$map$1$2.dex
+|   |   |   |                       |       PreferenciasMetaFoco$observarMinutos$$inlined$map$1.dex
+|   |   |   |                       |       PreferenciasMetaFoco$salvarLembretes$1.dex
+|   |   |   |                       |       PreferenciasMetaFoco$salvarLembretes$2.dex
+|   |   |   |                       |       PreferenciasMetaFoco$salvarMinutos$1.dex
+|   |   |   |                       |       PreferenciasMetaFoco$salvarMinutos$2.dex
+|   |   |   |                       |       PreferenciasMetaFoco.dex
+|   |   |   |                       |       
+|   |   |   |                       +---modelo
+|   |   |   |                       |       CapituloInfo.dex
+|   |   |   |                       |       CatalogoCapitulos.dex
+|   |   |   |                       |       ComposableSingletons$CatalogoCapitulosKt.dex
+|   |   |   |                       |       NivelCapitulo.dex
+|   |   |   |                       |       
+|   |   |   |                       \---ui
+|   |   |   |                           +---telas
+|   |   |   |                           |       CapituloHostScreenKt.dex
+|   |   |   |                           |       ComposableSingletons$CapituloHostScreenKt.dex
+|   |   |   |                           |       ComposableSingletons$IndiceLivroScreenKt.dex
+|   |   |   |                           |       IndiceLivroScreenKt$IndiceLivroScreen$1$1$1$1$1$1$1$2$1$1.dex
+|   |   |   |                           |       IndiceLivroScreenKt$IndiceLivroScreen$1$1$1$1$1$1$1$2$2.dex
+|   |   |   |                           |       IndiceLivroScreenKt$IndiceLivroScreen$1$1$1$1$3$1$1.dex
+|   |   |   |                           |       IndiceLivroScreenKt$IndiceLivroScreen$lambda$4$0$0$0$$inlined$items$default$1.dex
+|   |   |   |                           |       IndiceLivroScreenKt$IndiceLivroScreen$lambda$4$0$0$0$$inlined$items$default$2.dex
+|   |   |   |                           |       IndiceLivroScreenKt$IndiceLivroScreen$lambda$4$0$0$0$$inlined$items$default$3.dex
+|   |   |   |                           |       IndiceLivroScreenKt$IndiceLivroScreen$lambda$4$0$0$0$$inlined$items$default$4.dex
+|   |   |   |                           |       IndiceLivroScreenKt$IndiceLivroScreen$lambda$4$0$0$0$0$0$0$$inlined$items$default$1.dex
+|   |   |   |                           |       IndiceLivroScreenKt$IndiceLivroScreen$lambda$4$0$0$0$0$0$0$$inlined$items$default$2.dex
+|   |   |   |                           |       IndiceLivroScreenKt$IndiceLivroScreen$lambda$4$0$0$0$0$0$0$$inlined$items$default$3.dex
+|   |   |   |                           |       IndiceLivroScreenKt$IndiceLivroScreen$lambda$4$0$0$0$0$0$0$$inlined$items$default$4.dex
+|   |   |   |                           |       IndiceLivroScreenKt$WhenMappings.dex
+|   |   |   |                           |       IndiceLivroScreenKt.dex
+|   |   |   |                           |       
+|   |   |   |                           \---theme
+|   |   |   |                                   ColorKt.dex
+|   |   |   |                                   ThemeKt.dex
+|   |   |   |                                   TypeKt.dex
+|   |   |   |                                   
+|   |   |   +---runtime_symbol_list
+|   |   |   |   \---debug
+|   |   |   |       \---processDebugResources
+|   |   |   |               R.txt
+|   |   |   |               
+|   |   |   +---signing_config_versions
+|   |   |   |   \---debug
+|   |   |   |       \---writeDebugSigningConfigVersions
+|   |   |   |               signing-config-versions.json
+|   |   |   |               
+|   |   |   +---stable_resource_ids_file
+|   |   |   |   \---debug
+|   |   |   |       \---processDebugResources
+|   |   |   |               stableIds.txt
+|   |   |   |               
+|   |   |   +---stripped_native_libs
+|   |   |   |   \---debug
+|   |   |   |       \---stripDebugDebugSymbols
+|   |   |   |           \---out
+|   |   |   |               \---lib
+|   |   |   |                   +---arm64-v8a
+|   |   |   |                   |       libandroidx.graphics.path.so
+|   |   |   |                   |       libdatastore_shared_counter.so
+|   |   |   |                   |       libimage_processing_util_jni.so
+|   |   |   |                   |       libsurface_util_jni.so
+|   |   |   |                   |       
+|   |   |   |                   +---armeabi-v7a
+|   |   |   |                   |       libandroidx.graphics.path.so
+|   |   |   |                   |       libdatastore_shared_counter.so
+|   |   |   |                   |       libimage_processing_util_jni.so
+|   |   |   |                   |       libsurface_util_jni.so
+|   |   |   |                   |       
+|   |   |   |                   +---x86
+|   |   |   |                   |       libandroidx.graphics.path.so
+|   |   |   |                   |       libdatastore_shared_counter.so
+|   |   |   |                   |       libimage_processing_util_jni.so
+|   |   |   |                   |       libsurface_util_jni.so
+|   |   |   |                   |       
+|   |   |   |                   \---x86_64
+|   |   |   |                           libandroidx.graphics.path.so
+|   |   |   |                           libdatastore_shared_counter.so
+|   |   |   |                           libimage_processing_util_jni.so
+|   |   |   |                           libsurface_util_jni.so
+|   |   |   |                           
+|   |   |   +---sub_project_dex_archive
+|   |   |   |   \---debug
+|   |   |   |       \---dexBuilderDebug
+|   |   |   |           \---out
+|   |   |   +---symbol_list_with_package_name
+|   |   |   |   \---debug
+|   |   |   |       \---generateDebugRFile
+|   |   |   |               package-aware-r.txt
+|   |   |   |               
+|   |   |   \---validate_signing_config
+|   |   |       \---debug
+|   |   |           \---validateSigningDebug
+|   |   +---kotlin
+|   |   |   \---compileDebugKotlin
+|   |   |       +---cacheable
+|   |   |       |   |   last-build.bin
+|   |   |       |   |   
+|   |   |       |   \---caches-jvm
+|   |   |       |       +---compilerPluginFiles
+|   |   |       |       |       outputs-generated-for-plugins.tab
+|   |   |       |       |       outputs-generated-for-plugins.tab.keystream
+|   |   |       |       |       outputs-generated-for-plugins.tab.keystream.len
+|   |   |       |       |       outputs-generated-for-plugins.tab.len
+|   |   |       |       |       outputs-generated-for-plugins.tab.values.at
+|   |   |       |       |       outputs-generated-for-plugins.tab_i.len
+|   |   |       |       |       sources-referenced-by-plugins.tab
+|   |   |       |       |       sources-referenced-by-plugins.tab.keystream
+|   |   |       |       |       sources-referenced-by-plugins.tab.keystream.len
+|   |   |       |       |       sources-referenced-by-plugins.tab.len
+|   |   |       |       |       sources-referenced-by-plugins.tab.values.at
+|   |   |       |       |       sources-referenced-by-plugins.tab_i.len
+|   |   |       |       |       
+|   |   |       |       +---inputs
+|   |   |       |       |       source-to-output.tab
+|   |   |       |       |       source-to-output.tab.keystream
+|   |   |       |       |       source-to-output.tab.keystream.len
+|   |   |       |       |       source-to-output.tab.len
+|   |   |       |       |       source-to-output.tab.values
+|   |   |       |       |       source-to-output.tab.values.at
+|   |   |       |       |       source-to-output.tab.values.s
+|   |   |       |       |       source-to-output.tab_i
+|   |   |       |       |       source-to-output.tab_i.len
+|   |   |       |       |       
+|   |   |       |       +---jvm
+|   |   |       |       |   \---kotlin
+|   |   |       |       |           class-attributes.tab
+|   |   |       |       |           class-attributes.tab.keystream
+|   |   |       |       |           class-attributes.tab.keystream.len
+|   |   |       |       |           class-attributes.tab.len
+|   |   |       |       |           class-attributes.tab.values.at
+|   |   |       |       |           class-attributes.tab_i
+|   |   |       |       |           class-attributes.tab_i.len
+|   |   |       |       |           class-fq-name-to-source.tab
+|   |   |       |       |           class-fq-name-to-source.tab.keystream
+|   |   |       |       |           class-fq-name-to-source.tab.keystream.len
+|   |   |       |       |           class-fq-name-to-source.tab.len
+|   |   |       |       |           class-fq-name-to-source.tab.values.at
+|   |   |       |       |           class-fq-name-to-source.tab_i
+|   |   |       |       |           class-fq-name-to-source.tab_i.len
+|   |   |       |       |           constants.tab
+|   |   |       |       |           constants.tab.keystream
+|   |   |       |       |           constants.tab.keystream.len
+|   |   |       |       |           constants.tab.len
+|   |   |       |       |           constants.tab.values.at
+|   |   |       |       |           constants.tab_i
+|   |   |       |       |           constants.tab_i.len
+|   |   |       |       |           internal-name-to-source.tab
+|   |   |       |       |           internal-name-to-source.tab.keystream
+|   |   |       |       |           internal-name-to-source.tab.keystream.len
+|   |   |       |       |           internal-name-to-source.tab.len
+|   |   |       |       |           internal-name-to-source.tab.values.at
+|   |   |       |       |           internal-name-to-source.tab_i
+|   |   |       |       |           internal-name-to-source.tab_i.len
+|   |   |       |       |           package-parts.tab
+|   |   |       |       |           package-parts.tab.keystream
+|   |   |       |       |           package-parts.tab.keystream.len
+|   |   |       |       |           package-parts.tab.len
+|   |   |       |       |           package-parts.tab.values.at
+|   |   |       |       |           package-parts.tab_i
+|   |   |       |       |           package-parts.tab_i.len
+|   |   |       |       |           proto.tab
+|   |   |       |       |           proto.tab.keystream
+|   |   |       |       |           proto.tab.keystream.len
+|   |   |       |       |           proto.tab.len
+|   |   |       |       |           proto.tab.values.at
+|   |   |       |       |           proto.tab_i
+|   |   |       |       |           proto.tab_i.len
+|   |   |       |       |           source-to-classes.tab
+|   |   |       |       |           source-to-classes.tab.keystream
+|   |   |       |       |           source-to-classes.tab.keystream.len
+|   |   |       |       |           source-to-classes.tab.len
+|   |   |       |       |           source-to-classes.tab.values.at
+|   |   |       |       |           source-to-classes.tab_i
+|   |   |       |       |           source-to-classes.tab_i.len
+|   |   |       |       |           subtypes.tab
+|   |   |       |       |           subtypes.tab.keystream
+|   |   |       |       |           subtypes.tab.keystream.len
+|   |   |       |       |           subtypes.tab.len
+|   |   |       |       |           subtypes.tab.values.at
+|   |   |       |       |           subtypes.tab_i
+|   |   |       |       |           subtypes.tab_i.len
+|   |   |       |       |           supertypes.tab
+|   |   |       |       |           supertypes.tab.keystream
+|   |   |       |       |           supertypes.tab.keystream.len
+|   |   |       |       |           supertypes.tab.len
+|   |   |       |       |           supertypes.tab.values.at
+|   |   |       |       |           supertypes.tab_i
+|   |   |       |       |           supertypes.tab_i.len
+|   |   |       |       |           
+|   |   |       |       \---lookups
+|   |   |       |               counters.tab
+|   |   |       |               file-to-id.tab
+|   |   |       |               file-to-id.tab.keystream
+|   |   |       |               file-to-id.tab.keystream.len
+|   |   |       |               file-to-id.tab.len
+|   |   |       |               file-to-id.tab.values.at
+|   |   |       |               file-to-id.tab_i
+|   |   |       |               file-to-id.tab_i.len
+|   |   |       |               id-to-file.tab
+|   |   |       |               id-to-file.tab.keystream
+|   |   |       |               id-to-file.tab.keystream.len
+|   |   |       |               id-to-file.tab.len
+|   |   |       |               id-to-file.tab.values.at
+|   |   |       |               id-to-file.tab_i
+|   |   |       |               id-to-file.tab_i.len
+|   |   |       |               lookups.tab
+|   |   |       |               lookups.tab.keystream
+|   |   |       |               lookups.tab.keystream.len
+|   |   |       |               lookups.tab.len
+|   |   |       |               lookups.tab.values.at
+|   |   |       |               lookups.tab_i
+|   |   |       |               lookups.tab_i.len
+|   |   |       |               
+|   |   |       \---classpath-snapshot
+|   |   |               shrunk-classpath-snapshot.bin
+|   |   |               
+|   |   +---outputs
+|   |   |   +---apk
+|   |   |   |   \---debug
+|   |   |   |           app-debug.apk
+|   |   |   |           output-metadata.json
+|   |   |   |           
+|   |   |   \---logs
+|   |   |           manifest-merger-debug-report.txt
+|   |   |           
+|   |   \---tmp
+|   |       \---compileDebugJavaWithJavac
+|   |               previous-compilation-data.bin
+|   |               
+|   \---src
+|       +---androidTest
+|       |   \---java
+|       |       \---com
+|       |           \---example
+|       |                   ExampleInstrumentedTest.kt
+|       |                   
+|       +---main
+|       |   |   AndroidManifest.xml
+|       |   |   
+|       |   +---java
+|       |   |   \---com
+|       |   |       \---example
+|       |   |           |   MainActivity.kt
+|       |   |           |   
+|       |   |           +---capitulos
+|       |   |           |       Cap01Texto.kt
+|       |   |           |       Cap02ColumnRow.kt
+|       |   |           |       Cap03BotaoIcone.kt
+|       |   |           |       Cap04CampoTexto.kt
+|       |   |           |       Cap05SwitchCheckbox.kt
+|       |   |           |       Cap06CardLazyColumn.kt
+|       |   |           |       Cap07LazyVerticalGrid.kt
+|       |   |           |       Cap08ScaffoldBarra.kt
+|       |   |           |       Cap09DialogModalSheet.kt
+|       |   |           |       Cap10Navegacao.kt
+|       |   |           |       Cap11ViewModelEstado.kt
+|       |   |           |       Cap12DataStorePrefs.kt
+|       |   |           |       Cap13RoomBancoLocal.kt
+|       |   |           |       Cap14RepositoryViewModel.kt
+|       |   |           |       Cap15AnimacaoProgresso.kt
+|       |   |           |       Cap16CameraXComprovante.kt
+|       |   |           |       Cap17AppMetaFoco.kt
+|       |   |           |       Cap18MetaFocoComCamera.kt
+|       |   |           |       
+|       |   |           +---dados
+|       |   |           |       MetaRepository.kt
+|       |   |           |       MetaRoom.kt
+|       |   |           |       PreferenciasDataStore.kt
+|       |   |           |       
+|       |   |           +---modelo
+|       |   |           |       CapituloModelo.kt
+|       |   |           |       CatalogoCapitulos.kt
+|       |   |           |       
+|       |   |           \---ui
+|       |   |               +---telas
+|       |   |               |       CapituloHostScreen.kt
+|       |   |               |       IndiceLivroScreen.kt
+|       |   |               |       
+|       |   |               \---theme
+|       |   |                       Color.kt
+|       |   |                       Theme.kt
+|       |   |                       Type.kt
+|       |   |                       
+|       |   \---res
+|       |       +---drawable
+|       |       |       app_icon_metafoco_1795527241436.jpg
+|       |       |       ic_launcher_background.xml
+|       |       |       ic_launcher_foreground.xml
+|       |       |       
+|       |       +---mipmap-anydpi-v26
+|       |       |       ic_launcher.xml
+|       |       |       ic_launcher_round.xml
+|       |       |       
+|       |       +---mipmap-hdpi
+|       |       |       ic_launcher.png
+|       |       |       ic_launcher_round.png
+|       |       |       
+|       |       +---mipmap-mdpi
+|       |       |       ic_launcher.png
+|       |       |       ic_launcher_round.png
+|       |       |       
+|       |       +---mipmap-xhdpi
+|       |       |       ic_launcher.png
+|       |       |       ic_launcher_round.png
+|       |       |       
+|       |       +---mipmap-xxhdpi
+|       |       |       ic_launcher.png
+|       |       |       ic_launcher_round.png
+|       |       |       
+|       |       +---mipmap-xxxhdpi
+|       |       |       ic_launcher.png
+|       |       |       ic_launcher_round.png
+|       |       |       
+|       |       +---values
+|       |       |       colors.xml
+|       |       |       strings.xml
+|       |       |       themes.xml
+|       |       |       
+|       |       \---xml
+|       |               backup_rules.xml
+|       |               data_extraction_rules.xml
+|       |               
+|       \---test
+|           \---java
+|               \---com
+|                   \---example
+|                           Cap13RoomTest.kt
+|                           ExampleRobolectricTest.kt
+|                           ExampleUnitTest.kt
+|                           
++---build
+|   \---reports
+|       +---configuration-cache
+|       |   +---4xqzrda1ufsfdd3xkr4vrmu8j
+|       |   |   \---91hkjecrad5m7fgp4kxs4qvt
+|       |   |           configuration-cache-report.html
+|       |   |           
+|       |   +---5q1ppjon0d7vwkdo3zbrsbfj4
+|       |   |   \---c2ozpe19kx2y2fhxxcodgcbb4
+|       |   |           configuration-cache-report.html
+|       |   |           
+|       |   \---azparb90dh53vpgex83an2f8g
+|       |       +---9okblm1xlp8c69mhdkntp75ab
+|       |       |       configuration-cache-report.html
+|       |       |       
+|       |       +---czsbbk8l4iouvqbuzx43whwdo
+|       |       |       configuration-cache-report.html
+|       |       |       
+|       |       +---dwxkjppjfka0qckpyy4dseh7x
+|       |       |       configuration-cache-report.html
+|       |       |       
+|       |       \---e38t9krt6dhn9o5iqi7ptytys
+|       |               configuration-cache-report.html
+|       |               
+|       \---problems
+|               problems-report.html
+|               
++---gradle
+|   |   gradle-daemon-jvm.properties
+|   |   libs.versions.toml
+|   |   
+|   \---wrapper
+|           gradle-wrapper.properties
+|           
+\---livro
+        00_Abertura_Paginas_Iniciais.md
+        00_Indice_Geral.md
+        Cap00_Preparando_o_Ambiente.md
+        Cap01_Primeiro_Composable_e_Text.md
+        Cap02_Column_Row_e_Spacer.md
+        Cap03_Acoes_com_Button_e_OutlinedButton.md
+        Cap04_Entrada_com_OutlinedTextField.md
+        Cap05_Checkbox_Switch_e_FilterChip.md
+        Cap06_Lista_com_LazyColumn_e_Card.md
+        Cap07_Painel_em_Grade_LazyVerticalGrid.md
+        Cap08_Scaffold_TopAppBar_e_FAB.md
+        Cap09_Janelas_Modais_AlertDialog_e_ModalBottomSheet.md
+        Cap10_Navegacao_com_NavHost_e_NavigationBar.md
+        Cap11_Arquitetura_MVVM_ViewModel_e_StateFlow.md
+        Cap12_Preferencias_Locais_com_DataStore.md
+        Cap13_Room_Entidade_DAO_e_Banco.md
+        Cap14_Repository_e_ViewModel_com_Flow.md
+        Cap15_Animacoes_e_Progresso_Reativo.md
+        Cap16_Camera_Nativa_com_CameraX.md
+        Cap17_Projeto_Final_MetaFoco_Completo.md
+        Cap18_Projeto_Final_Com_Camera_Integrada.md
+        Cap19_Proximos_Passos.md
+        Cap20_Glossario.md
+        Cap21_Erros_Comuns_e_Solucoes.md
+        

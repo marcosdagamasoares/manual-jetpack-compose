@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Manual Jetpack Compose</string>
+    <string name="indice_subtitulo">Do Júnior ao Avançado • 18 Capítulos Práticos</string>
+    <string name="filtro_todos">Todos</string>
+    <string name="filtro_junior">Júnior</string>
+    <string name="filtro_pleno">Pleno</string>
+    <string name="filtro_avancado">Avançado</string>
+    <string name="cd_voltar">Voltar para o índice de capítulos</string>
+    <string name="cd_abrir_capitulo">Abrir exemplo do capítulo</string>
+    <string name="btn_anterior">Anterior</string>
+    <string name="btn_proximo">Próximo</string>
+    <string name="dica_arquivos">Cada capítulo possui seu próprio arquivo Kotlin comentado linha a linha.</string>
+</resources>
