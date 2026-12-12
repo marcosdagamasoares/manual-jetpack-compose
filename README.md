@@ -140,7 +140,7 @@ Não é necessário modificar o código do projeto para alternar entre os capít
 
 1. Ao iniciar o aplicativo, a tela **Índice do Livro** (`IndiceLivroScreen.kt`) exibe o catálogo completo dividido em seções (Júnior, Pleno, Avançado).
 2. Toque em qualquer capítulo para abrir a tela de exemplo interativa (`CapituloHostScreen.kt`).
-3. Para voltar ao índice, utilize do botão de voltar na barra superior da vitrine ou o gesto de voltar do sistema Android.
+3. Para voltar ao índice, utilize o botão de voltar na barra superior da vitrine ou o gesto de voltar do sistema Android.
 
 ---
 
