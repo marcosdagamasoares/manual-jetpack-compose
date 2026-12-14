@@ -28,3 +28,5 @@ metadata.json
 /.idea/deviceManager.xml
 *.zip
 *.7z
+/.idea/.name
+/.idea/misc.xml
