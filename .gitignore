@@ -21,4 +21,10 @@ debug.keystore
 /livro/
 /.aistudio/
 /Manual_Jetpack_Compose.docx
-
+estrutura_projeto.txt
+.env.example
+metadata.json
+/.idea/deploymentTargetSelector.xml
+/.idea/deviceManager.xml
+*.zip
+*.7z
